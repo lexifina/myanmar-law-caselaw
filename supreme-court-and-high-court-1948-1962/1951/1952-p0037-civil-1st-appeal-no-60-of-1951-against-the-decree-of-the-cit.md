@@ -1,0 +1,50 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1951-11-07
+number: "Civil 1st Appeal No. 60 of 1951 against the decree of the City Civil Court, Rangoon, in Civil Regular Suit No. 989 of 1950, dated the 31st May 1951."
+url: "https://rcms.usc.gov.mm/precedentDetail/1576924101130"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1576924101130"
+law_report_year: "1952"
+pages: "37-41"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U San Maung, J."
+note: "."
+---
+
+# KO TIN(APPELLANT) V. KO KYIN THEIN AND ONE (RESPONDENTS).
+
+KO TIN(APPELLANT)
+V.
+KO KYIN THEIN AND ONE (RESPONDENTS). *
+Urban Rent Control Act, s, 11 (1) (a) — Fixing of standard -- Whether effect retrospective-- Notice to quit--Claiming at contract rare prior to such fixing whether valid.
+
+Civil 1st Appeal No. 60 of 1951 against the decree of the City Civil Court, Rangoon, in Civil Regular Suit No. 989 of 1950, dated the 31st May 1951.
+
+Before U San Maung, J.
+
+A contract of lease should be considered binding upon the parties until it has been modified by agreement or by operation of law. Until the Controller of Rents issues a certificate fixing Standard Rent, the original contract of lease. cannot be said to be altered in any way; only such fixation alters the rate agreed upon originally. Where, therefore, a notice of demand at the agreed rate for a period prior to the fixation of Standard Rent is served and not complied with, the landlord's notice cannot be said to be bad in law. The fixation of Standard Rent has no retrospective effect.
+S. I. Abowath and five others v. T.H. Khan, (1950) B.L.R. 308; S. L. Burma. S. M. Abowath, (1950) B.L.R. 404,referred to.
+Khin Maung for the appellant.
+Ba Hpu for the respondents.
+U SAN MAUNG, J.-- In Civil Regular Suit No. 989 of 1950 of the City Civil Court, Rangoon, the plaintiff appellant Ko Tin sued the defendant-respondents Ko Kyin Thein and Ma Than Kyi for their ejectment from the premises in suit namely, one room in-house No. 29 of 1stStreet, Old Race Course Qwethit, Rangoon. The suit is one under section 11 (1)(a) of the Urban Rent Control Act and the plaintiff alleged that rents for the months of May, June and July were due at the time the suit was filed on the
+
+4th September 1950, and that notice to quit under the Transfer of Property Act, as also the requisite notice, under section 11 (1) (a) have been duly sent. The defendants in their written statement denied that rent was due at the rate of Rs. 20 per mensem as the standard rent had been fixed at Rs. 12 per mensem by the Controller of Rents, Rangoon, in his Proceeding No. 445 W of 1949-50 and that they had, in reply to the plaintiff's notice, offered to pay Rs. 12 which was the amount due after setting off the amounts which they had already paid in excess of the standard rent. Two issues were framed by the learned 4th Judge of the City Civil Court as follows:
+“1. Did the plaintiff refuse to accept the rent at reduced rates? If so what is the legal effect?
+2. Is the notice bad in law as the standard rent has been fixed at Rs. 12?”
+After examining the parties in the case, the learned Judge held that the notice was valid as the standard rent had not yet been fixed at the date of the notice but that the defendants should not be ejected as only Rs. 12 was due after adjustment of the excess rent paid by them as provided for in section 17 of Urban Rent Control Act and the offer to pay this sum was refused by the plaintiff's Advocate. In the result the suit for the ejectment of the defendants was dismissed with costs. Hence this appeal. Now, it is clear that the learned 4th Judge of the City Civil Court has entirely misconceived the law when he held, as he did, that the fixation of the standard rent by the Rent Controller had a retrospective effect. The standard rent was only fixed on the 18th August 1950 as admitted by the defendant Maung Kyin Thein in his evidence. Therefore, rent due for the period prior to the18th August 1950 was the contractual rent. In
+
+this connection, the observation of a Bench of this High Court in S. I. Abowath and five others v. T. H. Khan (1) is apposite. There the learned Judges observed:
+“It seems to us that a contract of lease, which has been agreed upon between the parties, should be considered to be binding or subsisting, until it has been modified by agreement between the parties or by an operation of law. We are unable to understand how the original contract of lease made between the parties could be said to have been altered or modified in this case until the Controller of Rent bad issued the certificate fixing the standard rent. It appears to us that until the Controller of Rent issued a certificate fixing the standard rent nothing could be said to have been done or to have occurred by which it might be said that the original contract of lease which the parties have agreed upon had been altered, so far as the rate at which the rent is to be paid is concerned.”
+No doubt in Abowath's case (1), the standard rent fixed by the Controller of Rents was higher than the contractual rent. However, as pointed out by another Bench of this Court of which I was a member, in S. L Barua v. S. M. Abowath (2), there is really no difference in principle between the case where the contractual rent is raised by the Controller of Rents in fixing the standard rent and that in which the contractual rent is reduced by the Controller in exercising his powers undersection 19 of the Urban Rent Control Act. The following observation made by us in that case may be usefully repeated. We observed: --
+“Now section 5 (1) of the Urban Rent Control Act, 1948, provides that subject to the provisions of the Act, where the rent of any premises has been increased prior to the date on which the Act came into force or is increased during the continuance of the, Act above the standard rent, the amount by which such increased rent exceeds the standard rent shall, notwithstanding
+
+any agreement to the contrary, be irrecoverable. Therefore, where the standard rent has been fixed by the Controller of Rents under section 19 of the Urban Rent Control Act or is fixed by law under clause (II) of the definition of 'standard rent' occurring in section 2 (1), any rent in excess of the standard rent is a rent which is not lawfully due. In the absence of any standard rent having been fixed under section 19 of the Urban Rent Control Act or under clause (II) of the definition, the contractual rent must be deemed to be the lawful rent, as it cannot be said to exceed the standard rent' which is non-existent. In this connection we agree with the observations of a Bench of this Court in S. 1. Abowath and others v. T. H. Khan (1) where the learned Judges said:
+“It seems to us that a contract of lease, which has been agreed upon between the parties, should be considered to be binding or subsisting, until it has been modified by agreement between the parties or by operation of law. We are unable to understand how the original contract of lease made between the parties could be said to have been altered or modified in this case until the Controller of Rents had issued the certificate fixing the standard rent. It appears to us that until the Controller of Rents issues a certificate fixing the standard rent nothing could be said to have been done or to have occurred by which it might be said that the original contract of lease which the parties have agreed upon had been altered, so far as the rate at which the rent is to be pail is concerned.”
+Therefore when by a notice, dated the 8th August 1950 the plaintiff demanded rent from the defendants for three previous months at the rate of Rs. 20 per mensem, it was not sufficient for the defendants, in reply to that notice, to offer to pay rent for these three months merely at the rate of Rs. 12 per mensem and also to deduct therefrom excess rent said to have been paid for the months of February, March and April1950. Furthermore, when the landlord refuses to accept any rent referred to in clause (a) of section 11 (1), the proper course which a tentant should adopt is to deposit such rent with the Controller as provided
+
+for in section 14 (b) of the Urban Rent Control Act. This has not been done.
+It may perhaps be asked of what use is section 17 of the Urban Rent Control Act, if the fixation of the standard rent has no retrospective effect. However, as pointed out by us in S. L. BaruaV. S. M. Abowath (1) the contractual rent remains the lawful rent in the absence of any standard rent having been fixed by the Controller under section 19 of the Urban Rent Control Act itself in cases coming under clause (II) of the definition of standard rent given in section 2 of the Act. There may be cases where a tenant may have been paying more than the standard rent fixed under clause Il of the definition or where he has 'been compelled to pay or through ignorance had been paying rent in excess of the standard rent fixed by the Controller under section 19 of the Act. In such cases, section 17 (1) of the Urban Rent Control Act could be resorted to.
+For these reasons I would set aside the order of the 4th Judge of the City Civil Court dismissing the plaintiff-appellant's suit and direct that the defendant respondents be ejected from the suit premises as provided for in section 11 (1) of the Urban Rent Control Act for non-payment of the arrears of rent due from them. The defendant-respondents shall pay the costs of the plaintiff-appellant in the City Civil Court as well as in this Court, Advocate's fees in this Court, two gold mohurs. I would further add that it is still open to the defendants to make an application to the City Civil Court under section 14 of the Urban Rent Control Act for the rescission of the decree upon the fulfilment of such terms and conditions as may be imposed upon them by that Court.
