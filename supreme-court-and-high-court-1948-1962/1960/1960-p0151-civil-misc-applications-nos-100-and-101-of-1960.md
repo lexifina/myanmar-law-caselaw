@@ -1,0 +1,53 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1960-07-20
+number: "Civil. Misc. Applications Nos, 100 and 101 of 1960"
+url: "https://rcms.usc.gov.mm/precedentDetail/1578030763"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578030763"
+law_report_year: "1960"
+pages: "151-155"
+case_type: "တရားမမှု"
+case_sub_type: "Civil Miscellaneous Application"
+judges: "Present: U MYINT THEIN, Chief Justice of the Union, U Bo GYI and U AUNG THA GYAW, JJ"
+note: "Present: U MYINT THEIN, Chief Justice of the Union, U Bo GYI and U AUNG THA GYAW, JJ"
+---
+
+# U SAN (APPLICANT) ________________ (APPLICANT) DAW KHIN NYUN V. U WIN HTAIN AND THREE OTHERS
+
+U SAN (APPLICANT)
+________________ (APPLICANT)
+DAW KHIN NYUN
+V.
+U WIN HTAIN AND THREE OTHERS
+______________________________ (RESPONDENTS)*
+U WIN HTAIN AND THREE OTHERS
+Municipal Act; s. 157 (1)-Duties of Rangoon Corporation when acting under-Power under-Not discretionary-Circumscribed by conditions-When Mandamus will lie-Interference with private rights-Strict compliance with law necessary in-Reason for.
+
+Civil. Misc. Applications Nos, 100 and 101 of 1960
+
+Present: U MYINT THEIN, Chief Justice of the Union, U Bo GYI and U AUNG THA GYAW, JJ
+
+Where the action proposed to be taken by the Rangoon Corporation under sub-s. (1) of s. 157 of the Municipal Act involves interference with or deprivation of rights to property, it is incumbent upon the Rangoon Corporation authorities to comply to the fullest possible extent with the requirements of the law sanctioning such act of interference or deprivation. In other words, the power to remove the occupiers and their property from the buildings is not one resting entirely in the discretion of the Corporation authorities. The exercise of such power is limited or circumscribed by the conditions set out in the sub-section by the use of the word "if it appears to be necessity in order to prevent imminent danger". The authorities concerned must first of all be satisfied that there was imminent danger calling for immediate preventive action. Where power is given to the Authority to take a certain action if certain named conditions are present and the Authority exercises the power in the absence of such conditions, Mandamus will lie to restrain it from doing so.
+State of Bombay to Laxkaidas, A.I.R. (1996) Bom: 468, referred to:
+Where interference with private rights as sanctioned under the Municipal Act is contemplated, care should be taken that the requirements of the law is complied with both in letter and spirits so that the bona fides of the Corporation authorities should not be open to question;
+Ba Maw and Zali Maw for the applicants.
+Nyun Tin, Kyat Myint and Hla Maung(Government Advocate) for the respondents.
+U AUNG THA GYAW, J.-These are two applications for Writs of Mandamus directed against the Rangoon Municipal Corporation authorities for restraining them from evicting the applicants from their respective places of business in the ground floor of the Cinema-house known as “New
+
+Palladium ” in Sule Pagoda Road, Rangoon. The first respondent U Win Htain is the Buildings Engineer of the ow Corporation and he, acting under orders of the second respondent, the Commissioner of the Corporation, served upon the applicants the eviction notices complained of on 1st June 1960 requiring them to vacate the premises within 14 days of the receipt of the notice. On the same date, the owner of the building, the third respondent, was similarly served with a notice requiring him to dismantle or demolish the structure down to its brick foundation. Both the notices mention that the state of the building was in a dangerous condition.
+The applicants allege that there was bad faith on the part of the third respondent, the owner of the building, and as against the Corporation authorities, they complain that the eviction notices were not authorised by the terms of section 157 (1) of the Municipal Act under which they purported to act.
+Bao faith if any on the part of the third respondent, the owner of the building, may possibly furnish a background to the action taken by the Corporation but is of no relevance in the proceedings in this Court for the relief of Mandamus applied for.
+The third respondent wanted to undertake extensive repairs to the cinema building and served the usual notices to quit upon the applicants in January and February 1960, Mention was made that the building operations would commence in the month of March. Then on 8th April 1960, the third respondent was served with a notice by the Corporation authorities, requiring him to execute certain repairs of a restricted character to the building: Taking advantage of this order, the third respondent had the whole: roof and superstructure of the building pulled down leaving practically only the four walls: standing. This excessive, zeal was displayed by the third respondent in the face of
+
+bitter opposition reflected in the two orders of Temporary injunction applied for and obtained by the applicants in the City Civil Court and the High Court. That was the state of affairs when the Corporation authorities decided to intervene with the eviction and demolition notices, addressed to the applicants and to the owner of the building respectively.
+The Corporation purported to act under section 157 sub-section (1) of the Municipal Act which reads" If any building, wall, structure or anything affixed thereto is in a ruinous or dangerous state, the Corporation may, by notice in writing, require the owner or occupier thereof forthwith either to remove the same or to cause such re pairs to be made thereto, as it considers necessary for the public safety, and if it appears to the Corporation to be necessary in order to prevent imminent danger, the Corporation may forthwith take such steps as may be necessary to avert such danger, and such steps may include the forcible removal without notice, from such building of all the occupiers thereof and their property."
+It would thus-appear that the eviction notices against the applicants were issued under the second part of the sub section. The applicants have now contended that as the partly demolished building now stands, there is no imminent danger to the public and that it was not necessary for the Corporation to take steps to avert a non-existent danger of the description set out in the said sub-section.
+It might possibly be conceded that where the action proposed to be taken by the Corporation involves interference with or deprivation of rights to property as alleged by the applicants, it was incumbent upon the Corporation authorities to comply to the fullest possible extent with the requirements of the law sanctioning such act of interference or deprivation. In other words, the power to re move the occupiers, and their property from the building
+
+is not one resting entirely in the discretion of the Corporation authorities The exercise of such power is limited or circumscribed by the conditions set out in the subsection by the use of the words " if it appears to it to be necessary in order to prevent imminent danger". The authorities concerned must first of all be satisfied that there was imminent danger calling for immediate preventive action. Where power is given to the Authority to take a certain action if certain named conditions are present and the Authority exercises the power in the absence of such conditions, Mandamus will lie to restrain it from doing so see State of Bombay v. Laxkaidas (1).
+It is therefore necessary in this case to discover whether the Corporation authorities took any step to satisfy themselves as to the presence of imminent danger before they served the notices of eviction on the applicants. From the records, it would appear that the Commissioner of the Municipal Corporation did ask the first respondent, the Buildings Engineer, to report to him regarding the condition of the New Palladium building. The instruction given by him in Burmese were in the following terms " "အ‌ဆောက်အဦးတစ်ခု၏အားလုံးစုံအခြေအနေ လတ်တလော အန္တရာယ်ဖြစ်စေနိုင်မည့် အဆင့်တွင်ရှိမရှိ" (whether or not the building as a whole would be a source of imminent danger)". The first respondent and four of his fellow Engineers in the employ of the Municipal Corporation formed themselves into a Board of Inspection and visited the building and made a report to the Commissioner regarding the dangerous condition of the building. After setting out the condition of the building as observed by them, they reported in Burmese "အဆောက်အဦး၏လက်ရှိ အခြေအနေအရဆိုလျှင် စိုးရိမ်ပြီး အန္တရာယ် ဖြစ်စေနိုင်သည့်ဟု အဖွဲ့မှ ယူဆကြပါသည်။ စိုးရိမ်ဘွယ်ရာ အခြေအနေတွင် ရှိသဖြင့် ၎င်းအဆောက်အဦ၏ အုတ်နံရံ အားလုံးကိုလုံးဝဖျက်သိမ်းပစ်ရန် သင့်ကြောင်း တင်ပြအပ်ပါသည်။” although the Burmese expression
+
+used by the Commissioner to express the meaning of the words "imminent danger" was not repeated in the Engineers' report, the description of the condition of the structure coupled with the recommendation for demolition of the walls would clearly amount to a decisive and affirmative answer to the query posed by the Commissioner.
+Thus the decision arrived at by the second respondent, the Commissioner of the Corporation, was not one which rested merely on his own discretion but was based on the report of the Board of five Engineers. In making their report, the Board of Engineers should have adhered to the use of the Burmese phraseology adopted by the Commissioner of the Corporation to express the meaning of the English words “imminent danger". Where interference with private rights as sanctioned under the Municipal Act is contemplated, care should be taken that the requirements of the law is complied with both in letter and spirit so that the bona fides of the Corporation authorities should not be open to question. In the present case, on the facts disclosed on the record the Corporation authorities would appear to have fully complied with the requirements of the law laid down in section 157 (1) of the Municipal Act and their action does not call for any interference by way of Mandamus or Prohibition. The applications will accordingly stand dismissed. The applicants ask for a direction from this Court for the grant of reasonable time for complying with the order of eviction. This is a matter which rests entirely in the discretion of the Corporation authorities who are best acquainted with the urgency of the situation described in their Engineers' report. There will be no order as to costs. Stay order will be withdrawn.
