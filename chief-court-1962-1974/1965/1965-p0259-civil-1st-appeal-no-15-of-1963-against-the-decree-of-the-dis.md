@@ -1,0 +1,77 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1965-03-29
+number: "Civil 1st Appeal No. 15 of 1963 against the decree of the District Court of Mandalay, passed in regular Suit No. 13 of 1960."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578025689"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578025689"
+law_report_year: "1965"
+pages: "259-267"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U San Maung and U Saw Ba Thein, JJ."
+note: "."
+---
+
+# HAJI B. P.MUSA (a) HAJI MUSA KAKA (APPELLANT) V. HAJI ABDULSAMAD (RESPONDENT)*.
+
+HAJI B. P.MUSA (a) HAJI MUSA KAKA (APPELLANT)
+V.
+HAJI ABDULSAMAD (RESPONDENT)*.
+Rent-Standard Rent Certificate under 1946 Act---whether valid during the lifetime of subsequent Acts. Rate at which rent to be awarded for different periods.
+
+Civil 1st Appeal No. 15 of 1963 against the decree of the District Court of Mandalay, passed in regular Suit No. 13 of 1960.
+
+Before U San Maung and U Saw Ba Thein, JJ.
+
+Where the plaintiff respondent had filed a suit for recovery of rent of the suit premises at the standard rent fixed by the Controller of Rents on 16th June 1947, for the period 1st December1947 to 31st July 1960 and the only question left on Appeal was at what rate the rent should be decreed.
+Held: (1) For the period 1stDecember 1947 to 17th January 1948 (the date of repeal of the 1948 Act), the plaintiff should be given rent at the rate fixed by the Controller on 16th June1947.
+(2) As regards rent for the period when the 1948 Act was in force, it is clear that the standard rent fixed on16th June 1947 ceased to be in force when the 1946 Act was repealed. There being no rent fixed by the Controller under the 1948 Act, the alternative is to find out the standard rent fixed under s. 2(f) (ii) of the 1948 Act, i. e, the rent on 1st September 1939. On the evidence it must be held that the rent on this date was Rs. 150 per mensem.
+(3) Regarding the period subsequent to the expiry of the 1948 Act, and the coming into force of the 1960 Act, the rent is to be the contractual rate of K 300 per mensem.
+(4) For the period 4th May 1960 to date of suit, the plaintiff cannot recover any root for want of a certificate by the Rent Controller appointed under the Act of 1960.
+Ko Ba Yin v. Ko Thein and one,(1958) B.L.R.616 (H.C.), referred to and followed.
+S. L. Verma for the appellant.
+K. C. Singh for the respondent.
+U SAN MAUNG, J.--This appeal by HajiMusa Kaka, the defendant in Civil Regular Suit No. 13 of 1960 of the District Court, Mandalay, is against the judgment and
+
+decree of that Court awarding a sum of K 51,680 to the plaintiff-respondent Haji AbduSamad as rent of the premises in suit for the period 1st of December 1947 till the 31st of July 1960. The facts giving rise to the present appeal are briefly these:
+The defendant-appellant Haji MusaKaka was the tenant of the plaintiff-respondent Haji Abdul Samad of the three east rooms of premises known as Holding No. 1/1, Block No. 602, Chan-e Thazan Ward, Mandalay. The tenancy was terminated on the 31st of July 1946 by a notice served on the defendant under section 106 of the Transfer of Property Act. The plaintiff then filed a suit being Civil Regular Suit No. 13 of 1951 of the Additional District Court of Mandalay for arrears of rent from 1st of March1946 till the 31st of July 1946 at Rs. 340 a month and damages for use and occupation from the 1st of August 1946 till the 31st of November 1947 at Rs.340 a month. The learned Additional District Judge gave a decree as prayed for. He also gave a decree for further damages from the date of suit till the date of eviction of the defendant. The defendant appealed, and a Bench of the then High Court confirmed the decree except that for further damages. The judgment of the then High Court confirming the judgment and decree of the trial Court was passed on the 18th of December 1956 after the Urban Rent Control Act, 1946,had been repealed by the Urban Rent Control Act, 1948, which came into force on the 17th of January 1948.
+On the 29th of August 1960, after the defendant Haji Musa Kaka had made unsuccessful attempts to make further appeals against the judgment and decree in Civil Regular Suit No. 13 of 1951 of the Additional District Court, the plaintiff Haji Abdul Samad instituted the suit now under appeal. He asked for damages for use and occupation of the three rooms by the defendant for the
+
+period 1st of December 1947 till the 31st of July 1960. In his plaint, Haji Abdul Samad stated that in spite of the decree for ejectment and for damages for use and occupation passed against the defendant Haji Musa Kaka, the defendant had remained in occupation of the three rooms in suit and that he was therefore liable to pay damages at the rate of K 340 per mensem. The defendant Haji Musa Kaka by his written statement to the original plaint contended, inter alia, that the plaintiff's suit for damages for use and occupation was not maintainable in law, as he being a tenant remaining in possession of the premises let to him after the termination of the tenancy, was a "tenant" as defined in clause (9) of section 2 of the Urban Rent Control Act, 1948. This contention was accepted by the learned District Judge who relied upon the decision of the late High Court in Bhogee-Ram v. U Ba So and one (1) which was based upon the definition of the "tenant" in clause (9) of section 2 of the Urban Rent Control Act, 1948.
+Accordingly, on the 31st of March1961, which was the last date of the closing of civil Courts for the purposes of section 4 of the Limitation Act, vide section 2 of the Special Limitation of Accrual of Interests Act, 1950, the plaintiff filed an amended plaint for recover of rent amounting to K 51,680 from the defendant for the period in question. The demand was made according to the Standard rent fixed by the Controller of Rents, Mandalay, on the 16th of June 1947 in Revenue Proceedings No. 67/XIII of 1946-47. The defendant filed an amended written statement after the amended plaint was allowed by the learned District Judge by his order dated the 30th of June 1961. He contended that he was the tenant of Messrs. AbdulSamad and sons and not of the plaintiff Haji Abdul Samad. He also contended that the so-called rent fixed by the Controller of Rents in his Revenue Proceedings
+
+No. 67/XIII of 1946-47 was not the standard rent within the meaning of the Urban Rent Control Act, 1948 or 1960, and that the standard rent was therefore that fixed by Statute, vide clause (t) of section 2 of the Urban Ren Control Act, 1948,and clause (I) of section 2 of the Urban Rent Control Act, 1960. He also contended that the claim for rent for the period of more than three years prior to the date of the suit was barred by limitation. Furthermore, he was entitled to be reimbursed for the expenses incurred by him in replacing the roof of the building which was removed by the plaintiff with a view to annoy him.
+On these pleadings the learned District Judge framed many issues as enumerated in the judgment now under appeal. After examining the witnesses cited by both the parties, the learned Judge held that he need not go into the question whether or not the premises were let prior to the 1st of September 1939 or between the 1st of September1939 and the 1st of January 1941 and of the rent for which these premises were let at these periods. He held that the fixation of the standard rent by the Rent Controller in Revenue Proceedings No. 67/XIII of 1946-47 was valid for the period during which the Urban Rent Control Act, 1948, and the Urban Rent Control Act, 1960, were in force. Accordingly, he gave a decree to the plaintiff as prayed for. The defendant's Advocate having waived the plea, the defendant was not entitled to deduct from the rent the cost of replacing the roof on the suit premises.
+Being dissatisfied with the judgment and decree of the trial Court, the defendant Haji Musa Kaka has filed the present appeal.
+Now, it is clear that although for the period subsequent to the termination of the lease of the three rooms in suit the plaintiff was rightly given a decree for damages for use and occupation of the building in Civil Regular Suit No. 13
+
+of 1951 of the Additional District Court, the suit for damages for the period subsequent to the 17th of January 1948, when the Urban Rent Control Act, 1948, came into force and the 1946 Act was repealed thereby, was not maintainable in law as rightly held by the learned District Judge in his order dated the 24th of March1961. The learned District Judge has also rightly, in our opinion, given the plaintiff leave to amend the plaint. This amended plaint having been filed on the 31st of March 1961, the plaintiff was saved from limitation in respect of the rent for the period of more than three years prior to the date of the present suit.
+It is an admitted fact that in spite of the judgment and decree having been passed against him in Civil Regular Suit No. 13 of 1951, the defendant remained in occupation of the three rooms in suit. It is also, an admitted fact that he never paid the plaintiff any rent for the period subsequent to the 1st of December 1947. The only question which therefore remains is at what rate should the rent be decreed
+(a) for the period while the Urban Rent Control Act, 1946, remained in force;
+(b) for the period during which the Urban Rent Control Act, 1948, remained in force; and
+(c) for the period subsequent to the8th of October 1959 when the Urban Rent Control Act, 1948, expired by efflux of time.
+Regarding (a), it is clear that for the period 1st of December 1947 till the 17th of January 1948, the plaintiff should be given rent at the rate fixed by the Controller in Revenue Proceedings No. 67/XIII of 1946-47.
+Regarding (b), it is clear that the standard rent fixed by the Controller of Rents on the 16th of June 1947 ceased to be in force when the Urban Rent Control Act, 1946, was repealed. As pointed out by the late High Court in Ko Ba
+
+Yin (a) Ali Mohamed Musa and one v. Ko Thein and one (2), under the Urban Rent Control Act,1948, the standard rent is either the rent fixed by statute under paragraph(II) of clause (f) of section 2 or by the Controller of Rents appointed under the 1948 Act as provided in section 19. It is common ground that the Controller of Rents appointed under the 1948 Act had never fixed any standard rent in respect of the three rooms now in suit. Therefore it is a matter for consideration whether there is any standard rent fixed by definition in paragraph (II) of clause (f) of section 2. For this purpose the evidence adduced in the case should be looked into, and the learned Advocates for both the appellant and the respondent have asked us to dispose of this issue as provided for in Order XLI, Rule 24 of the Civil Procedure Code. In our opinion, there is sufficient evidence adduced in the case to come to a finding on this issue.
+Now, the plaintiff Haji Abdul Samad said that about two years before the second world war, he had rented the three rooms now in suit to one Kala Singh at a rental of Rs. 100 per room; Kala Singh set up a bakery in these rooms. Regarding the three rooms on the west, he had let them out to one M. L. Badia at a rental of Rs. 300. When the defendant came into occupation of the suit rooms after the second world war, the agreed rent was Rs. 300 per mensem. The defendant Musa, on the other hand, said that he at first occupied the three rooms in suit during the Japanese occupation period for which he paid rent at Rs. 50 per mensem to the plaintiff's son, whose name was U Ba Chit. After the reoccupation of the country by the British, he agreed to pay enhanced rent of Rs. 300 per mensem. Later, the Controller of Rents also on his application fixed the standard rent at Rs. 300 per mensem.
+
+He also said that his predecessor, who was in occupation of the suit rooms for about five or six years before the second world war, was paying rent at the rate of Rs. 150per mensem.
+Maharaj (DW 4) said that the three rooms now occupied by the defendant were occupied by him prior to the year 1942 and that he had to pay daily rent of Rs. 6 for five or six years. Later the rent was reduced to Rs. 5 a day by the plaintiff. As regards the rooms on the west side, this witness said that they were occupied by M.I .. Badia, one of the defence witnesses.
+M. L. Badia (DW 5) himself said that he was in occupation of the three rooms on the west of the suit premises before the second world war at a rental of Rs. 6 a day, which was later reduced by the plaintiff to Rs. 5 a day. He ceased to occupy these rooms when Mandalay was bombed during the month of March 1942. He had been paying rent at Rs. 5 a day for a period of about three or four years before he ceased to occupy these rooms. The evidence of Badia is corroborated by Hansraj (DW 6).
+From the above evidence it is clear that for a period of about three or four years before March 1942, the three rooms in suit now occupied by the defendant Haji Musa Kaka and formerly occupied by Maharaj (DW 4) and the three rooms on the west formerly occupied by M. L. Badia (DW 5) were let out at the rate of Rs. 5 a day, which was approximately Rs. 150 per month, and that prior to that period the rental was Rs. 6 a day, which was approximately Rs. 180 per month. Accordingly, we must hold that the rent of the suit rooms on the 1st of September 1939 was Rs. 150per mensem. This is the standard rent under paragraph (II) (B) of clause (f) of section 2 of the Urban Rent Control Act, 1948. Accordingly, for the period the17th of January 1948 till the 8th of October
+
+1959, the plaintiff should be awarded rent at the rate of K 150 per mensem.
+Regarding (c), for the period subsequent to the expiry of and the coming into force of the Urban Rent Control Act, 1960, the Urban Rent Control Act, 1948, the plaintiff should be given rent at the contractual rate of K 300 per mensem. This was the rate agreed upon between the plaintiff and the defendant as admitted by the latter. For the period the 4th of May 1960 till the date of the suit, the plaintiff cannot recover any rent for want of a certificate by the Rent Controller appointed under the Urban Rent Control Act, 1960, because section 19 of the 1960 Act is standing in his way. He has not filed with this suit a standard rent certificate granted to him by the Controller appointed under the 1960 Act. Of course, such a certificate is not now necessary for the period prior to the coming into force of the Urban Rent Control Act, 1960, because section 19 only enacts that the Court should not accept plaint in suits for the recovery of rents due after the enactment of the 1960 Act unless a certificate by the Controller certifying the standard rent has been attached to the plaint.
+For the reasons given above the judgment and decree of the District Court, Mandalay, now appealed against must be varied. Instead of a decree for Rs. 51,680, there will be a decree for K23,673.22 comprised of the following:
+K
+(a) --- --- 515.48
+(b) --- --- 21,108.71
+(c) --- --= 2,049.03
+---------------
+Total --- 23,673.22
+-----------------
+
+The plaintiff must receive proportionate costs in the trial Court. As regards costs in this appeal, since the appellant and the respondent are partially successful, we would direct that each party should bear its own costs.
