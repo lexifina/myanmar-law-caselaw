@@ -1,0 +1,52 @@
+---
+court: "High Court of Judicature at Rangoon"
+date: 1939-12-19
+number: "Criminal Appeal No. 1056 of 1939"
+url: "https://rcms.usc.gov.mm/precedentDetail/1596709627"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1596709627"
+law_report_year: "1940"
+pages: "386-391"
+case_type: "ရာဇဝတ်မှု"
+case_sub_type: "Criminal Appeal"
+judges: "Before Mr. Justice Sharpe."
+note: "Criminal Appeal from the order of the 3rd Additional Magistrate of Rangoon in Cr. Reg. Trial No. 741 of 1939."
+---
+
+# MOHAMED KHALICK v. THE KING.
+
+MOHAMED KHALICK v. THE KING.*
+Limitation—Accused convicted and released on signing bond—Subsequent sentence—Appeal against sentence in time—Appeal against order of conviction time-barred—Criminal Procedure Code, ss. 408, 562, 563—Limitation Act, art. 155.
+
+Criminal Appeal No. 1056 of 1939
+
+Before Mr. Justice Sharpe.
+
+A person against whom a conviction is recorded under s. 562 of the Criminal Procedure Code and who is subsequently sentenced more than sixty days after the recording of the conviction can appeal against the sentence only, if he does so within sixty days from the date of that sentence. In cases coming within s. 562 and 563 of the Code the proceedings fall into two parts—the sentence does not immediately follow the conviction--but that does not deprive the person convicted of the right given him by s. 408 of the Code of appealing against either conviction only, or sentence only, or, subject to limitation, against both.
+Na Chit Su v. King-Emperor, 5 L.B.R. 129; Mi Shwe Nyun v. King-Emperor, (1904-06) 1 U.B.R. Cr. Pr. 6; Nga Thein Maung v. The King, Cr. App. 870 of 1939, H.C. Ran.; Shankar Sukul v. The King, (1940) Ran. 381, referred to.
+
+SHARPE, J.—A preliminary point on limitation arises in this appeal.
+The appellant was convicted on the 16th September last of theft in a dwelling-house, by the Fourth Additional Magistrate, Rangoon, who is a Magistrate of the First Class and from whose sentences and orders an appeal lies to this Court by virtue of the provisions of sub-section (2) of section 27 of the Burma Courts Act, 1922. The learned magistrate did not regard the case as one calling for a term of imprisonment and, acting under the provisions of section 562 of the Code of Criminal Procedure, he released the appellant upon his entering into a bond without sureties, in the sum of Rs. 100, for one year, and in the meantime to keep the peace and to appear and receive sentence when called upon to
+
+do so within that period. The appellant failed to be of good behaviour for as long as a year and he was accordingly brought before the learned magistrate, who then sentenced him; under the provisions of sub-section (2) of section 563 of the Code of Criminal Procedure, to four months' rigorous imprisonment. That was on the 21st November last. On the 28th November the appellant filed the present appeal, which is expressed to be against both "the conviction and sentence dated the 21st November." It is now suggested that the present appeal is barred by reason of the provisions of Article 155 of the First Schedule to the Limitation Act, as having been filed more than sixty days from the date of the original conviction on the 16th September.
+There is no reported authority on the point, but in the recent unreported case of Nga Thein Maung v. The King (1), in which the same point arose, but which was, however, an appeal against sentence only, my learned brother Mackney held, but without giving his reasons, that the period of limitation ran from the date of the sentence. I respectfully agree with his decision, and think that it may be useful if I take this opportunity to give my reasons for so doing.
+I myself have pointed out in the recent case of Shankar Sukul and others v. The King (2) that, when the provisions of sections 562 and 563 are invoked, the usual procedure of conviction followed immediately by sentence is divided into two parts. The second part, namely, the sentence, is postponed ; in certain events it will never be passed, but, if it is, it will at least be postponed. Sections 562 and 563 provide an exception to the rule laid down in sub-section (2) of section 258 that conviction must be followed immediately by sentence.
+
+There is no doubt that a person dealt with under section 562 may appeal at once against his conviction ; see Mi Shwe Nyun v. King-Emperor (1), Ma Chit Su v. King-Emperor (2), and Shankar Sukul and others v. The King (3). In Ma Chit Su's case (2) the learned Judge expressly declined to decide the point in the present appeal, because, before him, it was merely a hypothetical case, while in Mi Shwe Nyun's case (1) the Judicial Commissioner had stated the very question I now have to decide, but he, similarly, avoided giving an answer to it, observing, at page 8 :
+
+" . . . it is apparent that a clear and consistent scheme of appeals in cases under sections 562, 380 and 563 cannot readily be evolved from the rules in Chapter XXXI (of the Code of Criminal Procedure), which were framed before those sections were enacted."
+
+By reason of the provisions of Article 155 of the First Schedule to the Limitation Act a person dealt with under section 562 must appeal against his conviction within sixty days of the recording of that conviction, But the question remains whether if he is bound over for, say, one year and commits a breach of his recognizance more than sixty days from the date of his conviction, he can then appeal against his sentence.
+Section 404 of the Code of Criminal Procedure enacts that "no appeal shall lie from any judgment or order of a Criminal Court except as provided for by (that) Code or by any other law for the time being in force." Section 408, which is one of the sections of that Code giving a right of appeal, is in very wide and general terms ; it provides that "any person convicted on a trial held by. . . a . . . Magistrate of the First Class . . . . may appeal . . . . ."
+
+It is to be observed that no limitation is placed upon what he may appeal against. Once he is tried and convicted by a Magistrate of the First Class, he may appeal, and the scope of his appeal is in no wise limited, so that he may appeal against his conviction only, or against his sentence only, or against both his conviction and sentence.
+Now let me turn to the Limitation Act. The words of Article 155 of the First Schedule thereto (which governs appeals under section 408 of the Code of Criminal Procedure) are sixty days from "the date of the sentence or order appealed from." If a man could not appeal from his sentence only, the words "sentence or" would have no meaning. As in proceedings under sections 562 and 563, sentence may, with perfect propriety, and frequently is, passed more than sixty days after the recording of the conviction, the time for appealing against a sentence passed under section 563 must, in my judgment, commence to run from the date of the sentence. The words of sub-section (2) of section 27 of the Burma Courts Act are worth noting. " . . . . . . . appeals . . . . . from the sentences or orders . . . . ." Thus the words of Article 155 are directly linked up with those of section 408.
+In my judgment a person against whom a conviction is recorded under section 562 and who is subsequently sentenced more than sixty days after the recording of the conviction can appeal against the sentence if he does so within sixty days from the date of that sentence. Were the view which I have just been expressing not the correct one, a convicted person, who has been quite properly convicted, and who does not wish to question the propriety of his conviction and who has been dealt with under section 562, would be deprived of all opportunity of questioning on appeal what may be
+
+an unduly severe sentence, merely because, by his own good behaviour in the early days following his : conviction, he was not sentenced till more than sixty days from the date of his conviction.
+As I have already pointed out, in cases coming under sections 562 and 563 the proceedings fall into two parts—the sentence does not immediately follow the conviction—but that does not, in my judgment, deprive the person convicted of the right given him by section 408 of appealing against either conviction only, or sentence only, or both. If he is dissatisfied with the conviction, although he has not been sentenced, he may appeal against the conviction only. If he is not dissatisfied with the conviction and therefore does not appeal against it, he can nevertheless, if dissatisfied with the subsequent sentence (if any), then appeal against the sentence only. If he did not, at first, appeal against the conviction and is subsequently sentenced within sixty days of the conviction, he can, if he does so within those sixty days, appeal against both conviction and sentence at one and the same time, if he desires so to do; but, if he does not appeal promptly against conviction only, he runs the risk, by waiting to appeal till he is sentenced, of finding his appeal against conviction barred by lapse of time.
+It has been suggested that by allowing a convicted person to appeal first against conviction and, if that appeal fails and he subsequently commits a breach of his recognizance and is sentenced, allowing him then to appeal against sentence—it is said that, by doing that, a convicted person is given a right of second appeal. The answer to that suggestion is this: the convicted person is not having a second appeal against the same decision ; he is having a first (and his only) appeal against conviction, and subsequently his first (and his only) appeal against sentence.
+
+In the present case the appellant did not appeal against conviction within sixty days from the date: thereof. That part of the present appeal which is The King, against conviction is therefore barred. (The Memorandum of appeal is wrong in giving the date of the conviction as the 21st November ; that is the date of sentence, the conviction having been on the 16th September.) The present appeal is, however, within time in so far as regards that portion of it which is against sentence.
+I have considered the facts of the case and am quite unable to say that the sentence of four months' rigorous imprisonment is excessive. The appeal is therefore dismissed.
