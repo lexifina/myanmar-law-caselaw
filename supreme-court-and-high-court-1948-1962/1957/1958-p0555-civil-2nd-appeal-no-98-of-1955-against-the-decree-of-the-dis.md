@@ -1,0 +1,74 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1957-09-20
+number: "Civil 2nd Appeal No. 98 of 1955 against the decree of the District Court of Bassein in Civil Misc. Appeal No. 1 of 1955, dated the 5th October 1956, arising out of the decree dated the 21st July 1955 in Civil Misc. Case No. 1 of 1955 of the Subdivisional Court of Bassein."
+url: "https://rcms.usc.gov.mm/precedentDetail/1577169674"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1577169674"
+law_report_year: "1958"
+pages: "555-562"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U Ba Thoung, J."
+---
+
+# U JONE BIN AND ONE (APPELLANTS) v. N. B. SEN GUPTA (RESPONDENT)
+
+U JONE BIN AND ONE (APPELLANTS)
+
+v.
+
+N. B. SEN GUPTA (RESPONDENT) *
+
+Transfer of Property Act, s. 52-Lis pendis Transferee pendente lite bound by any legal decision against transferor-Civil Procedure Code, s. 144 Restitution-Damages and mesne profits recoverable from ejector only and not from his representatives.
+
+Civil 2nd Appeal No. 98 of 1955 against the decree of the District Court of Bassein in Civil Misc. Appeal No. 1 of 1955, dated the 5th October 1956, arising out of the decree dated the 21st July 1955 in Civil Misc. Case No. 1 of 1955 of the Subdivisional Court of Bassein.
+
+Before U Ba Thoung, J.
+
+Where after the respondent was ejected from the suit premises by the first appellant in the execution of a decree for ejectment and before she ejectment decree against the respondent was finally adjudicated upon, the lease of the suit premises was made by the first appellant to the second respondent.
+
+Held: That the doctrine of his pendis as embodied in s. 52 of the Transfer of Property Act applies and that the second appellant being a transferee of the suit premises pendente lite was bound by any legal decision against his transferor and he could not be allowed to plead that he was not bound by the decision against his transferor, the first appellant, on the ground that he was not a party thereto.
+
+Nishi Kanta Shala Mondal and others v. Kumar Promotha Nath Roy and others, A.I.R. (1 34) Cal, 145, referred to.
+
+Held also: That possession can therefore be recovered from the second appellant also on an application under s. 144, Civil Procedure Code ; but that as he was not responsible for the eviction of the respondent from the suit premises, no damages and mesne profits could be recovered from him and that these could only be recovered from the ejector, the first appellant.
+
+Phani Bhusan Dhar v. Anukul Mukherjee and others, A.I.R. (1929) Cal. 590; Sukhan Singh and others v. Uma Shankar Misir and others, A.I.R. (1935) All. 65, referred to.
+
+Ba Shun for the appellants.
+
+N. C. Sen and G. N. Banerji for the respondent.
+
+U BA THOUNG, J.--This appeal is connected with Civil Second Appeal No. 97 of 1955. The 1st appellant send the respondent for ejectment from his house
+
+No. 50, Strand Road, Bassein, in Civil Regular Suit No. 7 of 1951 of the Subdivisional Court, Bassein, and obtained a decree. It was incorporated in the decree that if the respondent paid a sum of K 3,330 due as arrears of rent in five equal monthly instalments, the decree was to be rescinded. The respondent appealed against that judgment and decree to the District Court, Bassein, and the District Court, on the 10th September 1951, confirmed the decree for ejectment but the amount of arrears of rent was modified to K 2,840. The appellant then took out execution for recovery of costs and possession of the premises on 22nd September 1951 in Civil Execution Case No. 9 of 1951. On 5th November 1951 the respondent preferred a second appeal to the High Court in Civil Second Appeal No. 87 of 1951 against the judgment and decree of the District Court, but his appeal was dismissed. On 14th January 1953 the Subdivisional Court, Bassein, directed the issue of warrant of ejectment on the application made by the 1st appellant U Jone Bin; but before the warrant of ejectment could be executed, the respondent applied to the Subdivisional Court saying that he would pay the arrears of rent as ordered by the High Court and prayed for withdrawal of the warrant of ejectment. His application was, however, rejected by the then Subdivisional Judge on 31st January 1953, and an order was passed to proceed with the execution of the decree for ejectment. The respondent was forcibly evicted on 1st February 1953, and on 3rd February 1953 the first appellant leased out the premises to the second appellant. In the meantime, the respondent appealed against that order of the Subdivisional Judge to the District Court, and the District Court set aside the Subdivisional Judge's order of 31st January 1953 and directed that fresh
+
+dates for payment of the instalments be imposed and that undisturbed possession of the premises be given to the respondent. The first appellant then appealed to the High Court in Civil Second Appeal No. 27 of N. 1953 against the order of the District Court. The High Court not only confirmed the decision of the District Court but fresh dates for payment of ·instalments were fixed as the original dates for payment of instalments had lapsed; and the High Court ordered that the ejectment decree be rescinded if the instalments were paid accordingly and that the first appellant could proceed with his execution if any instalment was defaulted by the respondent. The respondent, then paid two instalments in conformity with the High Court's judgment, and he applied again in the Subdivisional Court, under section 144 and/or section 151 of the Civil. Procedure Code, for restitution of the suit premises to him and for damages, compensation and mesne profits, against both the appellants. The first appellant contended that the respondent was not entitled to restitution either under section 144 or 151 of the Civil Procedure Code; and the second appellant contended that since he had obtained the suit premises as a monthly tenant from the first appellant, he was neither liable to restore the premises to the respondent nor was he liable to pay any damages or compensation. The learned Subdivisional Judge by exercising the inherent powers of the Court under section 151 of the Civil Procedure Code passed an order for restitution of the premises on 21st July 1955 as against the first appellant only, and he rejected the respondent's claim for damages, etc., and for restitution as against the second appellant. The first appellant then preferred an appeal against that order to the District Court of Bassein in Civil Miscellaneous Appeal No. 3 of 1955.
+
+and the learned District Judge held that the respondent's application for restitution could be made under section 144, Civil Procedure Code, and that as against the second appellant also, he has held that the second appellant being a transferee of the suit premises pendente lite he was bound by any legal decision against his transferor, and that he could not be allowed to plead that he was not bound by the verdict against his transferor on the ground that he was not a party thereto; that the second appellant being a representative of its lessor, the first appellant, section 144, Civil Procedure Code, applies and that he was also liable to restore the suit premises to the respondent. Accordingly the learned District Judge confirmed the order of the Subdivisional Judge directing the first appellant to restore the premises to the respondent, As against the second appellant he had set aside the order of the Subdivisional Judge dismissing the application of the respondent for restitution and for damages, and he directed the second appellant also to restore possession of the suit premises to the respondent. The lower Court was also directed to hold an inquiry according to law for the purpose of granting damages, etc., as may be appropriate as against the first appellant. Hence this appeal.
+
+I have already stated my reasons in the connected appeal in Civil Second Appeal No. 97 of 1955 that section 144 of the Civil Procedure Code applies to the application of the respondent for restitution of the suit premises, and that the Subdivisional Court need not even invoke the inherent powers under section 151, Civil Procedure Code in ordering the restoration of the suit premises; and the reasons given in that appeal apply to this appeal also.
+
+The only question to be considered in this appeal is whether an order for restitution of the suit premises
+
+and for payment of damages, etc., as claimed by the respondents, should be passed against the second appellant also, as the latter had contended that he had obtained the suit premises as a monthly tenant n. of the first appellant and that he was neither liable to restore the premises to the respondent nor liable to pay any damages, etc. I have stated earlier that the respondent was forcibly evicted on 1st February 1953 and that on 3rd February 1953 the first appellant had leased out the suit premises to the second appellant. It is therefore clear that the lease of the suit premises was made by the first appellant to the second appellant and that the latter had taken possession of the same, before the ejectment decree against the respondent was finally adjudicated upon; and there cannot be any doubt that the doctrine of lis pendis as embodied in section 52 of the Transfer of Property Act applies. A transferee pendente lite is bound by any legal decision against his transferor and he cannot also be allowed to plead that he was not bound by the decision against his transferor on the ground that he was not a party thereto. Possession can therefore be recovered from the second appellant also on an application under section 144, Civil Procedure Code; but as he was not responsible for the eviction of the respondent from the suit premises, no damages or mesne profits could be recovered from him. The damages and mesne profits could only be recovered from the ejector, the first appellant. I am fortified in this view by the case of Phani Bhusan Dhar V. Anukul Mukherjee and others (1) which is on all fours to the present case. In that case A brought a suit against P for ejectment. The suit was decreed and P was dispossessed in execution of decree. The
+
+decree was finally reversed. But in the meantime, A granted a lease of property to third persons. P made an application under section 144 against A and third persons. It was held: “that he was entitled to recover possession as against all including the third persons, and to mesne profits for the period he was kept out of possession from A, and not from third persons for they were not responsible for depriving P of his possession of property.”
+
+The learned counsel for the appellant has referred to me the case of Rajjabali Khan Talukdar v. Faku Bibi (1). In that case one Rajjabali had instituted a suit for possession against the defendant and obtained an ex parte decree. He executed certain sub-leases in favour of third persons. Subsequently the ex parte decree was set aside, and Rajjabali's suit was eventually dismissed. The successful defendant applied for restitution against the sub-lessees let into possession by Rajjabali. The learned Judges held : “That the sub-leases were created by Rajjabali in favour of the opposite parties Nos. 13. to 23, not under the decree nor as a direct or immediate consequence of it, and, as the said defendants were strangers to the litigation and were in no sense the legal representatives of Rajjabali, no order of restitution should have been made against them."
+
+The view expressed by the learned Judges in the above case was not accepted in the case of Sukhan Singh and others v. Uma Shankar Misir and others (2) where it was held that
+
+“Section 144 makes it imperative, where a decree passed by the Court of first instance is reversed on appeal that the Court should place the winning party in the position which he or she would have occupied but for such decree. The winning party is entitled to have her
+
+land restored to her free from all encumbrances, including any tenancy that might have been created in the meantime by the party who was successful in the first Court but eventually was found to have no title to the land. Restitution under section 144 can be claimed not only against the opposite party, but also his representatives or persons deriving title from him."
+
+I am respectfully of the same view as expressed in the case of Sukhan Singh and others v. Uma Shankar Misir and others (1) that restitution under section 144 can be claimed not only against the opposite party, but also his representatives or persons deriving title from him. The order of the Sub divisional Judge of 31st January 1953 was reversed on appeal, and it is imperative that the Court should place the respondent who is the winning party in the same position which he would have occupied but for the erroneous order of the Subdivisional Judge. The third party Taik Gwan and Company (second appellant) took the benefit through the first appellant U Jone Bin through an erroneous order of the Subdivisional Judge, and that order has been set aside on appeal. The second appellant Taik Gwan and Company is only a representative of the first appellant U Jone Bin. In the commentaries under section 47 of the Civil Procedure Code, (D.F. Mulla's Civil Procedure Code, 12th Edition, Volume I, page 186), under the heading “Representatives", the learned Author Sir. Dinshaw F. Mulla had stated “The term 'representatives' in this section includes not only ‘legal representative' in the sense of heirs, executors or administrators, but also · representative in interest' that is, any transferee of the decree holder's interest, or any transferee of the judgment debtor's interest, who so far as such interest is
+
+concerned is bound by the decree”. Several authorities have been quoted in support of this statement, In the present case the second appellant is only a transferee of the first appellant's interest which the latter had obtained under the erroneous order of the Sub divisional Judge, and when that order is reversed on appeal, he is bound by that order. In the case of Nishi Kanta Shaha Mondal and others v. Kumar Promotha Nath Roy and others (1) it was held:
+
+“That a lessee inducted on the land by the judgment debtor pending litigation is a representative of his judgment-debtor within the meaning of section 47 and is bound by the decree passed against the judgment-debtor."
+
+For the reasons stated I uphold the judgment and decree of the lower appellate Court. The appeal is dismissed with costs. Advocate's fees fixed at K 85 as against the first appellant. There will be no order as to costs as against the second appellant.
