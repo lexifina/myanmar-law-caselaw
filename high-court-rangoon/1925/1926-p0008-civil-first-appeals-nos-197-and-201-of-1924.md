@@ -1,0 +1,49 @@
+---
+court: "High Court of Judicature at Rangoon"
+date: 1925-08-26
+number: "Civil First Appeals Nos. 197 and 201 of 1924."
+url: "https://rcms.usc.gov.mm/precedentDetail/1592472614"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1592472614"
+law_report_year: "1926"
+pages: "8-12"
+case_type: "တရားမမှု"
+case_sub_type: "တရားမပထမအယူခံမှု"
+judges: "Mr. Justice Rutledge, Chief Justice, and Mr. Justice Brown."
+note: "."
+---
+
+# V. P. R. V. CHOKALINGHAM CHETTIAR V. MAUNG THA O AND OTHERS v. B. ABIRCHAND AND ANOTHER
+
+V. P. R. V. CHOKALINGHAM CHETTIAR
+V.
+MAUNG THA O AND OTHERS v. B. ABIRCHAND AND ANOTHER*
+Res judicata-Different groups of lands transferred under one and same conveyance by A to B Suits in respect of one group instituted by Against B and persons deriving title through him disputing validity of conveyance On dismissal of suits by Trial Court appeals preferred by lo High Court and subsequently to Privy Council but without making B parly Respondent. Pending Privy Council appeals further suits in respect of another group of lands instituted by C in which validity of conveyance from A to B again agitated Decision in the first suits, whether a bar to the later suits-Mere contingency or possibility of Privy Council coming to a decision which may affect finality of decrees in the first suits, whether to remote or hypothetical to warrant Court to hold the sale decrces not final.
+
+Civil First Appeals Nos. 197 and 201 of 1924.
+
+Mr. Justice Rutledge, Chief Justice, and Mr. Justice Brown.
+
+Several groups of lands were transferred by the Chettyar firm of K. P. to Bansilall Abirchand, the first Respondent in the second of the present appeals. under one and the same registered conveyance. In respect of one group of the lands so transferred suits Nos. 18 and 19 of 1921, were instituted in the District Court of Pegu by the present appellants against Bansilall and certain persons deriving title through him in which the validity of the conveyance from K. P. to Bansilall was disputed. The District Court having held the conveyance valid and dismissed the suits, appeals were preferred by the Appellants to the High Court but without making Bansilall a party Respondent; these appeals also were dismissed, the High Court holding that the Appellants could not succeed in the absence of Bansilall as Respondent and also that, it being long after the period of limitation for the institution of appeals had expired, the Appellants could not be permitted at that stage to make Bansilall a party. Against these decisions the Appellants, after obtaining leave, had preferred appeals to the Privy Council. The Appellants, however, during the pendency of the said appeals instituted in respect of another group of the lands further suits against Bansilall and the persons deriving title through him, in which again the validity of the conveyance executed by K. P. in favour of Bansilall was the matter directly and substantially in issue.
+Held, that if the judgments and decree of the District Court in suits Nos, 18 and 19 were final, the principle of res judicata must apply.
+Held, that as the case stood the decisions of the District Court were final as regards the validity of the conveyance from K. P. to Bansilall, since, so far as Bansilall was concerned, he was not a party to the former appeals to the High Court, was not a party to the applications for leave to appeal to the
+
+Privy Council, and was not and could not be a party to the Privy Council Appeals.
+Held also that the mere contingency or possibility that their Lordships of the Privy Council might come to a decision which may affect the finality of the District Court's decrees as regards Bansilall, was too remote and too hypothetical for the Court to hold that it, in fact, had made the District Court's decrees not final.
+(See PG 9 Image)
+RUTLEDGE, C.J., AND BROWN, J.--These are two appeals from the decision of the District Court of Pegu deciding that the questions in issue were res judicata by reason of the decision in Civil Regular Nos. 18 and 19 of 1921 of the District Court of Pegu, the decision of which was confirmed on appeal to this Court in Civil First Appeals Nos. 242 and 243 of 1922.
+For the appellant it is urged that the decision of the District Court of Pegu was wrong in that the subject matter of the suits was quite different and that the parties were not the same; but the main contention of the appellant is that, the decision of the District Court, in C. R. Nos. 18 and 19 of. 1921 is not final by reason of an appeal to the King in Council.
+With regard to the first point, it is true that the subject matter of the two suits is different, namely, the lands in litigation in suits Nos. 18 and 19 of 1921, are not the same as the lands in the present suits. But this does not matter because, admittedly the defendants in the present suits, other than the first defendant, derived their title from the defendant Bansilall Abirchand who, in turn, derived his title from the K. P. Firm. The matter directly and substantially in issue in suits Nos. 18 and 19 was whether the transfer by the K. P. Firm to Bansilall
+
+Abirchand was valid. The District Court decided that it was. That is the matter which is directly and substantially in issue in the present two suits although the properties in these two groups of suits were different, they were all originally conveyed by the K.P Firm to Bansilall Abirchand by the same
+conveyance. Consequently, the matter directly and substantially in issue in the present suits has been directly and substantially in issue in the former suits between the same plaintiff and the same
+defendant, or the defendant under whom they and each of them claim. That being so, we are clearly of opinion that, if the judgment and decree of the District Court in suits Nos, 18 and 19 arc final, the principle of res judicata must apply. A more difficult question arises upon the second argument.
+For respondent No. 1 in the second of these appeals Mr. Cowasjee (and the other learned advocates for the other respondents have adopted his argument) contends that, though the validity of the conveyance from the K. P. Firm to Bansilall Abirchand was directly and substantially in issue in the District Court in suits Nos. 18 and 19 of 1921, and though the Court decided against the present appellant's contentions and held that the conveyance was perfectly valid, the appellant did not prefer an appeal so far as Bansilall Abirchand was concerned and that consequently, the findings of the District Court, on these issues, are final; that this Court dismissed the appeal which the present appellant preferred against the other respondents; that, though this Court has granted a certificate to appeal to the King in Council, Bansilall Abirchand is not a party to that appeal, and that, consequently the finality of the District Court's decree is not in question so far as Bansilall Abirchand is concerned.
+
+Mr. Aiyangar draws our attention to the order of this Court granting a certificate to appeal in which we said that it is clear that the appeal does involve substantial questions of law, namely, whether or not this Court was right in holding that the appeals could not succeed in the absence of Bansilall Abirchand and K.N.M.K Chetty Firm, as respondents, and whether it was right in refusing to allow them to be joined as respondents after the expiry of the period of limitation allowed for the institution of appeals. He urges that, as there is a possibility of con their Lordships of the Privy Council reversing the decision of the Appellate Court and ordering that Bansilall Abirchand be made a respondent and if their Lordships should take this course, the finality of the District Court's decree would be no longer in existence, and "he 'relies upon certain decisions reported in I.L.R. VI Bom, at page 110, I.L.R. XXIV Cal. at page 616 'and XI All. at page 148. We do not think that those decisions touch the point before us.
+It is clear that so far as Bansilall Abirchand was concerned, as the records stand at present, the finding with regard to the validity of the conveyance to him is not in question since he was not a party to the appeals to this Court, was not a party to the application for leave to appeal to the Privy Council, and is not and cannot be a party to the Privy. Council appeals. As the case stands, so far as the records of this. Court are concerned, the decision is final; and the mere contingency or possibility that their Lordships. of the Privy Council may come to a decision on the appeal at present contemplated with the present respondents which may affect the finality of the District Court's decree so far as Bansilall Abirchand is concerned, is, in our opinion, too
+
+remote and too hypothetical for us to consider and hold that it, in fact, has made the judgment and decree of the District Court not final.
+With regard to the decisions in VI Bom and XXIV Cal. which were cited as authorities for the proposition that, where an appeal was presented on two grounds and the Appellate Court decided only one and was silent as to the other, the principle of res judicata did not apply in respect of the issue not decided, we need only say that the principle of these cases cannot help the appellant in the circumstances of the present case, because, in those cases there were appeals and the parties were properly brought before the Court. In the present case, so far as Bansilall Abirchand was concerned, there was no appeal and the Appellate Court was consequently not competent to come to any decision with regard to the subject matter concerning him.
+For these reasons we consider that the appeal must be dismissed with costs.
