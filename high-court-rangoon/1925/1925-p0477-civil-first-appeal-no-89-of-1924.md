@@ -1,0 +1,50 @@
+---
+court: "High Court of Judicature at Rangoon"
+date: 1925-04-27
+number: "Civil First Appeal No. 89 of 1924"
+url: "https://rcms.usc.gov.mm/precedentDetail/1591679101"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1591679101"
+law_report_year: "1925"
+pages: "477-482"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Sir Sydney Robinson, Kt., Chief Justice, and Mr. Justice Maung Ba"
+note: "Civil First Appeal against the decree of this Court on the Original Side in Civil Regular No. 610 of 1922."
+---
+
+# CHINA AND SOUTHERN BANK, LTD. v TE THOE SENG
+
+CHINA AND SOUTHERN BANK, LTD.
+v
+TE THOE SENG*
+Money paid under mistake of fact, when recoverable-Mistake not between the parties, not a ground for recovery.
+
+Civil First Appeal No. 89 of 1924
+
+Sir Sydney Robinson, Kt., Chief Justice, and Mr. Justice Maung Ba
+
+Held that money paid under a mistake of fact, arising between the person making the payment and the payee, may be recovered but that money paid under a mistake of some fact with which the payee had nothing to do, cannot be recovered.
+Kelly v, Solari, 9 M. & W. 54; Townsend v. Crowdy, 8 C.B. & S. 477– distinguished.
+Clambers v. Miller, 32 L.J.C.P. 30-followed.
+Clifton-for the Appellant.
+Young-for the Respondent.
+ROBINSON, C.J., and MAUNG BA, J.-The suit out of which this appeal arises is founded on money had and received to plaintiff's use. In the plaint originally filed there was an allegation of negligence on the part of the defendant Bank. Defendant demanded the particulars of the alleged negligence. The plaintiff was unable to supply them, and the Court ordered that this paragraph be struck out, plaintiff reserving permission to file a plea of negligence, if, after inspecting documents, he was in a position "o do so. Eleven days later an amended plaint was filed and all allegations of negligence were omitted,
+There is no dispute as to the facts. The plaintiff firm carries on business in Penang under the style
+
+of Ghee Seng & Co. They have a branch in Rangoon under the style of Ghee. Seng Chan & Co. On the 16th July 1922, plaintiff firm in Penang received a telegram: purporting to come from them
+Rangoon branch. It ran as follows: -" Rupees bought pay Mercantile five thousand. Advice follow letter Ghee Seng Chan." On receipt of this telegram, plaintiff assumed it came from his Rangoon branch and went to the Mercantile Bank and, showing then the telegram, desired to pay in five thousand dollars. The Bank declined to receive the money saying that they had had no instructions to do so. On the 18th of July, the Mercantile Bank received å telegram “Receive five thousand Ghee Seng & Co., China and Southern Bank." Thereupon they informed plaintiff that they had now received advice and plaintiff paid them five thousand dollars. He was given a receipt in the ordinary printed form that the Bank uses, and in that, it is stated "For the credit of China and Southern Bank, Rangoon." It appears that one Gaw Keong Pho went to the defendant Bank and offered to sell them 5,000 dollars. He told them that he was the travelling agent of Ghee Seng & Co. of Penang. They asked if he had a power-of-attorney or any documents to prove this. He said he had not. They then enquired how he would pay them 5,000 dollars, and he said that Ghee Seng & Co. would pay the Mercantile Bank. They then instructed the Mercantile Bank to receive the money. After receiving advice from the Mercantile Bank that the money had been paid in, they paid Gaw Keong Pho the equivalent in Rupees. Subsequently plaintiffs enquired from their Rangoon branch and found that they had not sent this telegram. Gaw Keong Pho was searched for, but had, of course, disappeared.
+
+It is obvious that he committed a fraud upon the defendant Bank and upon the plaintiffs.
+The learned Judge in the Court below treated the case is being one raising the question as to Te Hot which of two innocent parties was to suffer by this fraud. He held that plaintiffs had not done or omitted to do anything that they ought to have done which made the success of the fraud more easy, but that the defendant Bank had not made enquiries and hail so conduced to the fraud, and he, therefore, held that plaintiff was entitled to recover his money back and that the defendant Bank was bound to restore it. He further held that even apart from that the money was paid to the Mercantile Bank by the plaintiff for his own use, and that the defendant Bank had received that money on account of the plaintiff firm and, through no fault of the plaintiff, had paid it away wrongly to someone else.
+The appeal has been argued before us solely on the question as to whether this was money paid by mistake, and reliance is placed on the case of Kelly v. Solari (1). In that case Parke, J., said : "If, indeed, the money is intentionally paid without reference to the truth or falsehood of the fact, the plaintiff meaning to waive all inquiry into it, and that the person receiving shall have the money at all events, whether the fact be true or false, the latter is certainly entitled to retain it ; but if it is paid under the impression of the truth of a fact which is untrue, it may, generally speaking, be recovered back, however careless the party paying may have been in omitting to use due diligence to inquire into the fact. In such a case the receiver was not entitled to it, nor intended to have it."
+
+We were also referred to the dictum of Williams, in Townsend v. Crowdy (2): “No doubt, at one time the rule, that money paid under a mistake of fact might be recovered back, was subject to the limitation that is must be shown that the party seeking to recover it back had been guilty of no laches. But since Kelly v. Solari (1) it has been established that it is not enough that the party had the means of learning the truth, if he had chosen to make inquiry. The only limitation now is, that he must not waive all enquiry." Now, it cannot be said in this case that plaintiff intended to waive all inquiry or intended that defendant Bank was to receive the money at all events, and, if the rule stopped there, plaintiff would be entitled to a decision in his favour. However, there is a further fact to be weighed in deciding these cases, and that is, that the mistake must be one as between the person paying and the person receiving the money and as to some fact affecting the right of the payee to receive the money.
+In Chambers v. Miller (3), this principle is dealt with by Erle, C.J. It was a case in which a person presented a cheque for payment at a Bank. The Cashier paid the money but, while the plaintiff was counting the money, he discovered that their client's account was overdrawn and demanded the money back. On plaintiff's refusing the money was taken forcibly from him and a suit was brought for assault and trespass for taking the money by force, and it was urged that plaintiff was entitled to recover it. Erle, C.J., said: "It is true that there was a mistake in cashing the cheque at all, but that was a mistake as between the defendants and their customer. As between the plaintiff and the defendants there was
+
+no mistake at all; the plaintiff asked the defendants to cash the cheque, and they did so. But then the defendants say that by reason of this mistake they had a right to revoke the transaction; but it is clear to me to that the money having once passed, it is, notwithstanding a mistake of this kind, a perfectly good payment and irrevocable. As to the case of Kelly v. Solari (1) and others of that class which have been cited, there the money was paid to a party who had no right to it whatever, and the mistake was between the parties themselves as to the money being due. Here the money was due, and as between the defendants and the plaintiff there was no manner of mistake whatsoever, and I am quite clear, that under these circumstances, the defendants could never have recovered back the money."
+Williams, J., in his judgment said: "It may be that if he had been aware of all the facts of which he afterwards became aware he would not have paid the money, but you cannot recover back money because you have paid it in ignorance of some fact which, had you known it, would have influenced you not to pay it; that fact being one with which the payee has nothing to do."
+The fact in this case is the fact that the telegram received by plaintiff on the 16th of July was a false telegram and did not come from his Rangoon branch. Plaintiff was asked, "for what purpose did you pay the money in ," and his answer was, “I paid the money in because on the 16th I received a telegram saying, 'Rupees bought by Gee Seng Chan" Again he was asked, “When you paid the money into the Mercantile Bank, did you give any instructions?" And he replied “No, because I paid it in, in accordance with the instructions I received by telegram.” It is
+
+no doubt true that believing that this telegram came from his Rangoon branch he paid in the money believing that the equivalent in Rupees would be paid to his Rangoon branch. But the mistake of fact, on which he relies, was not a mistake as between Robinson, him and the defendant Bank who received the money. The defendant Bank had nothing whatever to do with the fact that that telegram was a false telegram. The Bark was merely conducting an ordinary banking transaction with a stranger. All that they were concerned with was that they should get the dollars. They were told that plaintiff would pay the money in they instructed the Mercantile Back to collect the money the plaintiff did pay the money in, and they thereupon carried through an ordinary business transaction. Under these circumstances, the rule laid down in Kelly v. Solari (1) does not apply. The money was not had and received to the plaintiffs' use, and, in our opinion, the decision of the Court below was wrong, and must be reversed. The appeal will be accepted and the plaintiffs' suit dismissed with costs in both Courts.
