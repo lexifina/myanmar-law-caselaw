@@ -1,0 +1,85 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1963-12-21
+number: "Civil Reference No. 10 of 1963 against the order of the Income-tax Appellate Tribunal of Rangoon in its Appeal No. 46 of 1961, dated the 29th October 1962."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578028781"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578028781"
+law_report_year: "1963"
+pages: "903-911"
+case_type: "တရားမမှု"
+case_sub_type: "Civil Reference"
+judges: "Before U San Maung, U Saw Ba Thein and U Kyzw Zan U, J."
+note: "."
+---
+
+# MESSRS. NORWEGIAN AFRICA AND AUSTRALIA LINE LTD. (APPLICANT) v. THE COMMISSIONER OF INCOME-TAX, BURMA,
+
+MESSRS. NORWEGIAN AFRICA AND AUSTRALIA LINE
+LTD. (APPLICANT)
+v.
+THE COMMISSIONER OF INCOME-TAX, BURMA,
+RANGOON (RESPONDENT).*
+
+Income-tax Act--S. 10 (2) (ii) claim by shipping company of initial depreciation- Right of Income-tax Officer to assess without having recourse to Rule 33 -Depreciation on ships which did not come to Burma - reason for allowing depreciation. Income-tax A.1,s. 10 (2) (ii) - interest paid outside Burma - meaning of “business connection " -- dependent on facts of each case.
+
+Civil Reference No. 10 of 1963 against the order of the Income-tax Appellate Tribunal of Rangoon in its Appeal No. 46 of 1961, dated the 29th October 1962.
+
+Before U San Maung, U Saw Ba Thein and U Kyzw Zan U, J.
+
+In assessing the income-tax payable by the Applicants computation of the assessable income was made under Rule 33of the Incom3-tax Rules read with S. 10 of the Act.
+No initial depreciation was given in respect of certain ships belonging to the assessee company. Of these some of them(including new ship) had never come to Burma during the year in question:
+The main question therefore was what depreciation allowance should be made to the assessee company.
+The other question referred to was regarding the interest which was paid outside the Union of Burma.
+Held: If the Income-tax Officer is of the opinion that such amount cannot be computed except in the manner provided in Rule 33 he must make. the computation in accordance with the provisions of the Burma Income-tax Act as provided in that Rule.
+Where there are ships which had never come to Burma during the year in question it is open to the Income-tax Officer to ignore such ships, and a compute if he can what amount of income profits or gains had accrued to the non-resident shipping company by plying the ships which had come to Burma. In that case he need only consider whether he should give the annual 5 per cent depreciation in respect of the ships which actually came to Burma.
+Great Eastern Shipping Co., Ltd. v. The Commissioner of Income-tax, Burma Civil Reference No. I of 1960 of late High Court referred to.
+However if he decides to assess the non-resident shipping company on the basis of its world income because of the provisions of the Burma Income-tax Act, he is obliged to give 15 per cent initial depreciation in respect of newly
+
+installed ships and also to consider whether he should give 5 percent annual 1963 depreciation for the other ships which never came to Burma.
+The logic of the situation which compels the Income-tax Officer to allow nitial depreciation on the newly installed ships which never came to Burma is AFRICA AND that they being more modern and faster and more efficient will be able to A contribute greater profit to the shipping company.
+The next point to remember is, that the amount of depreciation which Burma THE COM- has to bear is in proportion to the freight earnings in Burma as against the total of receipts of the non-resident shipping company from its world business.
+In a taxing statute an equitable construction is not admissible and the words of the statute have to be simply adhered to.
+Messrs. Rowe & Co. v. The Secretary of State for India, XI L.B.R. 299; (1913) 3 K.B. 212 at p. 219;(1908) 1 K.B.705 at p. 709; Partington v. Attorney General, L.R. 4 H.L. 100at p. 122; The Attorney-General v. Tr. Earl of Selborne, (1902) 1 K.B. 338 at p. 396, referred to.
+Held further: Regarding the question of interest, the proviso to s. 10 (2) (iii) of the Burma Income-tax Act would only apply to interest paid outside of the Union of Burma if there is “business connection" between the shipping company and the lenders of money. This expression business connection" depends on the particular facts of each case. As the required information has not yet been given by the Tribunal the matter is referred back to it for a further statement.
+U Paing and Hla Taw (Advocates) for the applicants.
+Ba Kyaw (Government Advocate) for the respondents.
+U SAN MAUNG, J.-In Reference No. 13 of 1962 arising out of its order dated the 29th October 1962 passed in Appeal No. 46 of 1961 the Income-tax Appellate Tribunal, Rangoon, has referred to this Court the following questions of law:
+(1) Whether on the facts and circumstances of the case the sum of K 42,99,066 was an allowable deduction as initial depreciation for ships under Section 10 (2) (vi)of the Burma Income-tax Act read with Rule 33 of the Burma Income-tax Rules.
+(2) Whether on the facts and circumstances of the case the sum of K 51,62,672 was an allowable deduction as interest on borrowed capital
+
+under Section 10 (2) (iii) of the Burma Income- C.C. 1963 tax Act read with Rule 33 of the Burma Income-tax Rules.
+The facts giving rise to the present reference are briefly these:
+For the assessment year 1960-61 the applicants Messrs. Norwegian Africa and Australia Line Ltd., which BURMA, was a shipping company, was assessed to income tax and super tax on an income of K 92,297. The computation of the assessable income was made under the provisions of Rule 33 of the Burma Income-tax Rules read with section 10 of the Burma Income-tax Act. In making it the Income-tax Officer disallowed the following items:
+(1) A sum of K 42,99,066 on account of Initial Depreciation claimed under section 10 (2) (vi)of the Burma Income-tax Act and
+(2) A sum of K 51,62,672 on account of interest paid outside the Union of Burma vide section 10 (2) (ii)of the Burma Income-tax Act.
+The assessee appealed under section 30 of the Burma Income-tax Act to the Assistant Commissioner of Income tax and under section 33A of the Burma Income-tax to the Income-tax Appellate Tribunal, without avail. The assessee then asked the Tribunal to refer to this Court the two questions of law said to have arisen out of its appellate order with the result that these questions were referred to this Court as already mentioned above.
+Regarding question No. 1, it would appear that out of 8 ships belonging to the assessee Company which came to Burma and earned freight amounting to £ 134.674during the accounting year in question, 4 ships were over 20 years old and therefore no depreciation was claimed in respect of them. However, in connection with the 4 comparatively new ships, “Tai Ping Yang ", " Tabor”,
+
+"Tyr" and "Trinidad”, which were respectively installed in the year 1958, 1952, 1954. and 1943, the assessee Company claimed depreciation at the rate of 5 per cent per annum. The assessee Company also had new ships Line. LTD. installed in Oslo, Norway, for K 28,660,443. during the year ending the 31st of December 1959 and claimed initial depreciation therefor at 15 per cent. Not a single one BURMA, of these new ships came to Burma during the year in question. The question is what depreciation allowance should be made to the assessee Company.
+In the Great Eastern Shipping Co. Ltd. v. The commissioner of Income-tax, Burma (1) where the question referred was " Whether on the facts and circumstances of the case the sum of K 23,91,868 was allowable deduction as initial depreciation for the ships under section 10 (2) (vi) of the Burma Income-tax Act read with sub section (3) of section 42 of the Income-tax Rule," a Bench of the late High Court which included two members of the present Bench, after a careful consideration of the question involved answered it in the affirmative. In that case it was observed:
+“The view taken by the Income-tax Appellate Tribunal that the initial depreciation allowance under section 19 (2) (vi) was only admissible to local industries', is not warranted by the language of that section. Moreover, it only stands to reason that if a shipping company which is not a resident company in the Union of Burma is to be charged income-tax by virtue of section 42,sub-sections (1) and (3) of the Burma Income-tax Act and that as a mean of ascertaining the actual. amount of income profits or gains accruing to it, recourse should be had to Rule 33of the Burma Income-tax Rules initial depreciation should be allowed for the newly constructed ships in its fleet."
+In the case now under consideration, the Tribunal had, observed that there seems no question why this country
+
+should give full 5 per cent depreciation on ships other C.C. 1963 than newly constructed ones, and 15 per cent on newly constructed ships when these ships may be earning freight not only from this country but from other countries as well. As regards newly constructed ships, the Tribunal observed that unless itis shown that these ships actually came to Burma to earn freight during the accounting year in question, no initial depreciation allowance can be given to them. In our opinion, the Tribunal had not clearly appreciated the observations which we had made in the Great Eastern Shipping Co. Ltd. v. The Commissioner of Income-tax, Burma (1) quoted above. It is therefore necessary to give further explanation on the question in volved.
+Now, Rule 33 of the Burma Income-tax Rules is only an enabling provision. It reads:
+"33. In any case in which the Income-tax Officer is of opinion that the actual amount of the income, profits or gains accruing or arising to any person residing out of the Union of Burma whether directly or indirecty through or from any business connection in the Union of Burma cannot be ascertained, the amount of such income, profits or gains for the purposes of assessment to income tax may be calculated on such percentage of the turnover so. accruing or arising as the Income-tax Officer may consider to be reasonable or on an amount which bears the same proportion to the total profits of the business of such person (such profits being computed in accordance with the provisions of the Burma Income tax Act) as the receipts so accruing or arising bear to the total receipts of the business, or in such other manner as the Income tax Officer may deem suitable."
+If the Income-tax Officer considers that he can compute the actual amount of income, profits or gains accuring or arising to any person residing out of the Union of Burma without having recourse to Rule 33, he is perfectly at liberty to ignore its provisions. However, if he is of the
+
+opinion that such amount cannot be computed, except 1963 in the manner provided in Rule, 33, he must make the computation in accordance with the provisions of the Burma Income-tax Act as provided in that Rule.
+Now, let us assume that a shipping company has4 MISSIONER OCH entirely new ships installed and put into commission during the accounting year in question, and 4 other ships RANGOON. which are comparatively old. Also assume that out of the 8 ships, only one comparatively old ship comes to earn freight in Burma, while the 4 new ships and 3 other ships were earning freights by plying to and from other ports in the world. For the purpose of computing the amount of income, profits or gains accruing or arising to the non-resident shipping company through or from any business connection in Burma it is open to the Income tax Officer to entirely ignore the earnings from the 4 newly installed ships and 3 other ships belonging to the Company, and to compute if he can, what amount of income, profits or gains had accrued to the non-resident shipping company by plying the single comparatively old ship between ports in Burma and ports in foreign countries. In that case he need only consider whether he should give the annual 5 per cent depreciation in respect of the ship which actually came to Burma.
+However, if he decides to assess the non-resident ship ping company on the basis of its world income, because of the provisions of the Burma Income-tax Act, he is obliged to give 15 percent initial depreciation in respect of the 4 newly installed ships and also to consider whether he should give 5 percent annual depreciation for the other (3) ships which never came to Burma.
+It may be asked what logic is there in a situation which compels the Income-tax Officer to allow initial depreciation on the 4 newly installed ships which never came to Burma and which only plied between ports in foreign
+
+countries. The explanation is this: These 4 newly installed ships being more modern, will be faster and thus able to make more trips a year and therefore earn more income for the non-resident shipping company. Further more, being new ships, they will be more efficient and thus contribute to economy in running and maintenance expenditure. The net total result will be greater profit to INCOMAX the shipping company.
+The next point to remember is, that the amount of depreciation which Burma has to bear is in proportion to the freight earnings in Burma as against the total receipts of the non-resident shipping company from its world business.
+In this connection, we would like to quote the following passage from the judgment of Maung Kin, J. in Messrs. Rowe and Co. v. The Secretary of State for India (2) which we recently cited in another case. The learned Judge said:
+" It is a common place that in statutes of taxation the imposition of a duty must be in plain terms (3); such a statute must be construed strictly, and the onus lies upon the Crown to shew that the person whom it is sought to tax falls clearly within its operation (4). In Partington v. Attorney General (5) Lord Cairns says: 'I am not at all sure that in a case of this kind--a fiscal case-form is not amply sufficient; because, as I understand the principle of all fiscal legislation, is: If the person sought to be taxed comes within the letter of the law he must be taxed, however great the hardship may appear to the judicial mind to be. On the other hand, if the Crown seeking to recover the tax, cannot bring the subject within the letter of the law, the subject is free, however apparently within the spirit of the law the case might otherwise appear to be. In other words, if there be admissible, in any statute, what is called an equitable construction, certainly such a construction is not admissible in a taxing statute,
+
+Where you can simply adhere to the wonts of the statute". These observations. Were cited by Collins, M.R in The Attorney-General v: The Earl of Selborne (6) and the learned Judge proceeded to say: 'Therefore the Crown fails, if the case is not brought within the words of the statute, interpreted according to their natural meaning: and if there is a case which is not covered by the statute so interpreted that can only be cured by legislation, and not by an attempt to construe the statute benevolently in favour of the Crown."
+For the reasons given above we would answer question No. 1 in the affirmative.
+As regards the second question, we would refer the Tribunal to our judgment in Messrs. The Bharat Line Ltd. V. The Income-tax Appellate Tribunal, Rangoon and another (7). Although the present Reference was made a few months after our judgment in the case of Messrs. Barat Line Ltd. (7) the Tribunal has not given us any in formation likely to assist in coming to a conclusion whether the question referred should be answered in the affirmative or in the negative. As we have already pointed out, the proviso to section 10(2) (iii) of the Burma Income-tax Act would only apply to interest paid outside of the Union of Burma, if there was a business connection" between the shipping company and the lenders of money within the meaning of that expression in section 42 (1) of the Burma Income-tax Act. This expression “business connection" admits of no precise definition, and therefore the question must depend upon the particular facts of each case. Information is also necessary to show whether the persons making the loans to the assessee company had no other connection with that company than the making of isolated loans to them, or whether they were regular financiers so that the success or failure of their own money lending business was inextricably bound up with the success
+
+or failure of the assessee company. Information is also necessary to show what degree of control, if any, the persons to whom the interest had been paid, had in the affairs of the assessee company.
+Therefore, as provided for in section 66 (4) of the Burma Income-tax Act, we would refer the matter back to the Tribunal to make a further statement in the light of there marks made above.
