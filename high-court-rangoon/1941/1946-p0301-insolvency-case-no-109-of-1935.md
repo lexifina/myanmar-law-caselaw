@@ -1,0 +1,46 @@
+---
+court: "High Court of Judicature at Rangoon"
+date: 1941-08-22
+number: "Insolvency Case No. 109 of 1935."
+url: "https://rcms.usc.gov.mm/precedentDetail/1594029987"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1594029987"
+law_report_year: "1946"
+pages: "301-305"
+case_type: "တရားမမှု"
+case_sub_type: "Insolvency Case"
+judges: "Before Mr. Justice Blagden"
+note: "-"
+---
+
+# IN THE MATTER OF A.P. JOSEPH, INSOLVENT.
+
+IN THE MATTER OF A.P. JOSEPH, INSOLVENT.*
+Insolvency practice-- Death of person before his adjudication—Estate administered by Court—Payment of funeral expenses—No provision in case of insolvent dying after adjudication--Court's discretion to order payment of funeral expenses - Inquiries and account –Life insurance policy of deceased—Rangoon Insolvency Act, ss. 108, 109.
+
+Insolvency Case No. 109 of 1935.
+
+Before Mr. Justice Blagden
+
+If a man dies before he is adjudicated insolvent and his estate is administered by the Insolvency Court, his funeral expenses are payable out of the estate in priority to all other debts. But there is no statutory provision in the Rangoon Insolvency Act for payment of the funeral expenses of a person who has been adjudged insolvent before his death. As a matter of practice and fairness, the Court may order such expenses to be paid out of the estate having regard to all the circumstances of the case.
+In re Walter, (1929) 1 Ch.D. 647, referred to.
+Directions as to account, inquiries, payment, etc., given in this case as regards the proceeds of a policy on the life of a deceased insolvent vested in the Official Assignee.
+
+H. Basu for the applicant.
+
+Darwood for the creditors.
+
+BLAGDEN, J.—This is a rather unusual application and the question involved appears to me of some general importance. The material facts are as follows: One A. P. Joseph, whom I shall call "the deceased", was adjudicated insolvent in this Court on the 8th May 1935. He never obtained his discharge and he died on the 21st June this year. His creditors were Rs. 24,000 odd secured and Rs. 32,000 unsecured. The secured creditors have however been paid in full and dividends amounting to five annas in the rupee have been paid to the unsecured creditors. Prior to the 8th May 1935, at
+
+the instance of a secured creditor, and for the purpose of supporting that creditor's security, the deceased had effected a policy on his life for Rs. 10,000. He paid the premiums, or somebody did on his behalf, down to the commencement of the insolvency and after the insolvency the secured creditor concerned was able to realize sixteen annas in the rupee out of the other securities that he held and, accordingly, reassigned the policy to the Official Assignee.
+The policy was not therefore, properly speaking, after-acquired property of the deceased. Subject to the mortgage, it was the deceased's at the commencement of the insolvency and automatically it vested in the Official Assignee at that date. On its assignment to him by the mortgagee he was in a position to realize its surrender value. In fact he did not do so, but he kept the policy on foot, as a result of which and of the death of the deceased there is now due to him by the insurers a sum of Rs. 10,000.
+The widow of the deceased now petitions me that I give a direction to the Official Assignee to pay a sum of Rs. 850 out of the creditors' money. for funeral and connected expenses. At first blush that seems a most extraordinary thing to ask for, but it is not so extraordinary as it seems. Under section 109 sub-section (3) of our Insolvency Act the funeral expenses of a deceased debtor whose estate is being administered under section 108 are to be deemed preferential' debts and to be payable in full out of the debtor's estate in priority to all other debts. It seems an extraordinary thing that if man dies before he is adjudicated insolvent his funeral expenses rank before his ordinary debts, whereas if he is adjudged insolvent
+
+before he dies the entire, funeral expenses should have to be paid by his relatives. But however extraordinary it may be I should hesitate to incorporate into the Act something that is not there, for the purpose of relieving the necessities of the insolvent's surviving relatives, if it were not for the fact that a somewhat similar application under the English Act was made in In re Walter (1) before Tomlin J. as he than was ; he allowed the representatives of the deceased insolvent in that case their reasonable funeral expenses. There is, however, this important difference between the facts here and those in In re Walter (1) that the money out of which Tomlin J. directed payment to be made were aster-acquired property. The bankrupt had accumulated sums in the bank out of his personal earnings since the bankruptcy proceedings. He had incurred certain debts in the ordinary course of living and he then died and as a result the executors incurred funeral expenses. Undoubtedly Tomlin J. was influenced by the section corresponding to section 109 (3) of our Act, but also, I think, he had in his mind the fact that as the surplus of the debtor's savings, which, in turn, came out of his earnings, was going to the creditors, it was at least reasonable that the Official Assignee should pay the debts that the debtor had incurred in the ordinary course of living (for if he had not lived he could not have earned the money or saved it) and his funeral expenses (because, I suppose, if he had not died he might have spent all his savings).
+This case is very different and it is quite clear that I cannot make precisely the same order that Tomlin J. made ; for one thing I do not feel
+
+competent to decide on affidavit whether Rs. 850 is a reasonable sum to spend on the funeral expenses, of a gentleman who is insolvent, in the Jewish Community in Rangoon, which I myself am not a member of and know very little about. Another thing, of course, is that I have to bear in mind that the policy here was kept on foot by the Official Assignee and it would be a monstrous thing is the funeral expenses had to be paid in priority to the return to the Official Assignee of the premiums he has expended, with interest on them at a reasonable rate.
+I have even some doubt about whether I ought to make any order in the applicant's favour having regard to the fact that there are no statutory provisions dealing with the matter and that the application is made to me under what is sometimes, misleadingly, called the Common Law of Insolvency. It is misleading because insolvency, after all, is a pure creature of statute. But none the less there have grown up around the Act a certain number of rules of practice, one of which is that the Official Assignee as an officer of the Court is bound to act with the utmost propriety and fairness. On the whole I think it is fair to the relatives as the estate has benefited by the difference between the surrender value of the policy on the date that it was assigned to the Official Assignee plus the premiums that have been subsequently paid on it and the Rs. 10,000 which was received in consequence of the death) that a reasonable sum out of that difference might be allowed towards funeral expenses. I am aware that this is extending the principle laid down in In re Walter (1) but I think that Tomlin J. would have come to the same conclusion on these facts had they been before him.
+
+I accordingly propose to order first of all an account of the premiums paid by the Official Assignee for the purpose of keeping up the policy in question with interest on each of them at Court rate down to the foot of the account; secondly, an inquiry, unless the parties can agree, as to what was the surrender value of the policy at the date of its assignment to the Official Assignee by the creditor to whom it was mortgaged ; thirdly, an inquiry as to what sums have been spent and what liabilities incurred by the applicant for funeral expenses of the deceased and what sums and liabilities it was reasonable for her to expend or incur having regard to the position of the deceased, including the fact of his insolvency: fourthly, I propose to direct the Official Assignee :--to deduct from the policy moneys the aggregate sums ascertained by the account and the first inquiry : out of the balance of the policy moneys to pay his own costs in these proceedings, the costs of the opposing creditors, and, if the lesser of the two amounts ascertained by the second inquiry is Rs. 100 or more, the costs of the applicant; and, finally, out of the balance (in so far as it shall suffice), of the policy moneys to pay the lesser of the two sums ascertained by the second of the foregoing inquiries, that is to say the amount expended or incurred or the amount which it would be reasonable to pay, whichever be the less. The whole of this order, so far as it confers any benefit on the applicant, is conditional on her filling in all necessary forms and doing whatever else may be reasonably required of her by the Official Assignee for the purpose of enabling him to obtain payment of the policy moneys from the insurers.
