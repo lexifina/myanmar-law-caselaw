@@ -1,0 +1,45 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1950-11-29
+number: "Civil Appeal No. 4 of 1950 being appeal against the decree and judgment of the High Court in Civil 1st Appeal No. 1/49, dated the 25th August 1949."
+url: "https://rcms.usc.gov.mm/precedentDetail/1576733571"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1576733571"
+law_report_year: "1951"
+pages: "63-67"
+case_type: "တရားမမှု"
+case_sub_type: "Civil Miscellaneous Application"
+judges: "Present: SIR BA U, Chief Justice of the Union of Burma, MR. JUSTICE E MAUNG and U THAUNG SEIN, J"
+note: "Present: SIR BA U, Chief Justice of the Union of Burma, MR. JUSTICE E MAUNG and U THAUNG SEIN, J"
+---
+
+# DAW HLA MAY(APPELLANT) v. U KO YIN(RESPONDENT)
+
+DAW HLA MAY(APPELLANT)
+v.
+U KO YIN(RESPONDENT) *
+Urban Rent Control Act, 1946-Application for rescinding ejectment decree Closed-Similar fresh application--Urban Rent Control Act, 1948 coming into force before disposal,--Ss.11 (f) and 13 (c)--Appeal against order to District Court whether competent-Leave under s. 14-A.
+
+Civil Appeal No. 4 of 1950 being appeal against the decree and judgment of the High Court in Civil 1st Appeal No. 1/49, dated the 25th August 1949.
+
+Present: SIR BA U, Chief Justice of the Union of Burma, MR. JUSTICE E MAUNG and U THAUNG SEIN, J
+
+The Respondent obtained a decree for ejectment on 16th December 1946 when the Urban Rent Control Act, 1946 was in force. He applied for execution the next day praying for ejectment and claiming payment of arrears of rent. The judgment-debtor paid arrears and applied to have ejectment decree rescinded. Both applications were closed. A fresh application was made for rescission of the decree later. On 17th January 1948 the Urban Rent Control Act, 1948 came into force and the previous Act was repealed. On15th February 1948, the Respondent claimed he reasonably and bona fide required the premises for occupation by himself. This contention was upheld by the District Court of Mandalay on appeal. The High Court on second appeal varied the decree but on special appeal a Bench of the High Court restored the District Judge's Order. Upon appeal to the Supreme Court by Special Leave, it was contended that the Controller's certificate under s. 14-A was necessary to initiate a proceeding by a landlord for recovery of possession on any of the grounds mentioned in s. 11 (f).
+Held: That under s. 14 (2) of the Act the Court on an application for rescission must decide whether the order or decree sought to be rescinded would not have been made or given if the provision of s. 11 were in force at the time. The Act of 1948 in s. 11 (f) and(c) allows the landlord to sue for ejectment if the premises are reasonably and bona fide required by him for occupation by himself. Consequently the decision of the High Court was affirmed.
+Dr. Ba Han for the appellant.
+Messrs. Basu and Venkatram for the respondent.
+The judgment of the Court was delivered by
+
+MR. JUSTICE E MAUNG. —The two issues of importance which the learned counsel for the parties desire to canvass before us do not arise for consideration as the appeal must be dismissed on a short point. The essential facts are that the respondent obtained a decree for ejectment and arrears of rent against the appellant on the 16th December 1946 in Civil Suit No. 16 of 1946 of the 1st Assistant Judge, Mandalay. At the time, the Urban Rent Control Act of 1946 was in force. On the day following the making of the decree the respondent applied for execution in Civil Execution No. 15 of 1946, the remedies sought in execution being for ejectment and payment of the arrears of rent decreed in the suit. The appellant paid into Court the arrears of rent decreed and made an application undersection 14 of the Urban Rent Control Act of 1946 to have the decree for ejectment rescinded. Neither the respondent nor the appellant proceeded with their applications for execution of the decree of ejectment or for rescission of the decree, with the result that the proceedings in both applications were closed. On the 3rd May 1947 the appellant made a fresh application for rescission of the decree, again under section 14 of the Urban Rent Control Act of 1946. Objections were filed on behalf of the respondent and for one reason or another the case dragged on till 1948. On the 17th January 1948 the Urban Rent Control Act of 1946 was repealed and replaced by the Urban Rent Control Act of 1948. The Act of 1948 in sections 11 (f) and 13 (c) allows the landlord to sue for ejectment if the premises are reasonably and buna fide required by the landlord for occupation by himself or by any member of his family or for the occupation of any person for whose benefit the premises are held.”
+Obviously in view of this new enactment the respondent on the 25th February 1948 filed a document
+
+before the Assistant Judge of Mandalay which may reasonably be read either as an application for ejectment of the respondent in execution of the decree of the16th December 1946 or as additional objections to the granting of the appellant's petition of the 3rd of May 1947 for rescission of that decree. The Assistant Judge on this took evidence and holding that the respondent reasonably and bona fide required the premises for occupation by himself rejected the appellant's application for rescission.
+An appeal was preferred against this order of the Assistant Judge but the District Court of Mandalay dismissed the appeal affirming the trial Court's findings that the respondent reasonably and bona fide required the premises for his own residence. A single Judge of the High Court having varied the decree on appeal to the High Court, a Bench of the High Court before which, by leave of the learned Judge, Special Civil Appeal No. 1 of 1949 was heard directed "that the order of the District Court of Mandalay upholding that of the 1st Assistant Judge's Court of Mandalay dismissing the respondent Daw Hla May's application to rescind the decree for ejectment passed in Civil Suit No. 16 of 1946 of the said 1st Assistant Judge's Court on the 16th December 1946 be restored." It is against this decree of the High Court that an appeal with the special leave of this Court has been preferred.
+Before us Dr. Ba Han for the appellant contended that the document exhibited by the respondent before the1st Assistant Judge of Mandalay on the 25th February 1948 could not be acted upon by the Court in the absence of a certificate from the Controller undersection 14-A of the Rent Control Act of 1948. He says that this document was intended to initiate a proceeding by a landlord. for recovery of possession of the premises against a tenant on the grounds specified
+
+in clause(f) of section 11 of the Act and that in the absence of a certificate from the Controller the Court had no jurisdiction to determine the issue whether the premises are reasonably and bona fide required by the landlord for his residence. But when it was pointed out to him that the document is also reasonably capable of being treated as an objection made to the appellant's application for rescission of the decree, that: the Courts below had in fact treated the document in that sense and that section 14 (2) of the Act clearly indicates that the Court on an application for rescission must decide whether the order or decree sought to be rescinded" would not have been made or given if the provisions of section 11 were in force or applicable thereto at the time when the order or decree was made ", the learned counsel frankly admitted that he could not contest the competence of the 1st Assistant Judge to reject the appellant's application for rescission on the grounds taken by that learned Judge. The decision of this Court in Tai Chaun & Co. v. ChanSeng Cheong (1) is clearly in point. But Dr. Ba Han informs us that his client apprehends that the order of the Assistant Judge, which has been restored on appeal by a Bench of the High Court, may be interpreted as meaning more than it had decided. We see no grounds, however, for this apprehension. The decree of the High Court which we have reproduced earlier is quite specific.
+In this view of the case the appeal must be dismissed. The point which the learned counsel for the respondent desires to take before us, namely that an order to rescind the decree on an application under section 14 of the Urban Rent Control Act of 1946 or 1948, other than by a Judge of the Rangoon City Civil Court or by a District Judge is not
+
+appealable does not arise here for consideration as in any event we must uphold the decision of the Assistant Judge of Mandalay. Similarly, also, of the point taken by the learned counsel for the appellant that an application for execution of a decree for ejectment in the circumstances of this case would not be competent under section 14-A of the Urban Rent Control Act of 1948.
+The appeal is dismissed with costs. Advocate's fee ten gold mohurs.
