@@ -1,0 +1,53 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1963-04-10
+number: "Special Civil Appeal No. 1 of 1962, against the decree of the Appellate Side of the late High Court of Rangoon in Civil First Appeal No. 47 of 1960."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578028654"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578028654"
+law_report_year: "1963"
+pages: "159-164"
+case_type: "တရားမမှု"
+case_sub_type: "Special Civil Appeal"
+judges: "Before U San Maung and U Tun Tin, JJ."
+note: "."
+---
+
+# DAW THEIN SHWE (APPELLANT) /(APPLICANT) V. S. M. CHOWDHURY (RESPONDENT).
+
+DAW THEIN SHWE (APPELLANT) /(APPLICANT)
+V.
+S. M. CHOWDHURY (RESPONDENT).*
+Urban Rent Control Act-bona fide requirement by landlord for purpose of re-erection or major structural repairs--- dismantling of house still habitable for 10 of 15 years for re-erection--- whether requirement bona fide.
+
+Special Civil Appeal No. 1 of 1962, against the decree of the Appellate Side of the late High Court of Rangoon in Civil First Appeal No. 47 of 1960.
+
+Before U San Maung and U Tun Tin, JJ.
+
+Where the owner of a house which was about 30 years old, but was still habitable for 10 or 15 years, had sought to eject the tenant, on the ground that he required it bona fide for re-building.
+Held: The owner can be said to require it bona fide for the purpose of re-building.
+Regarding the means possessed by the owner, on the evidence, she is Undoubtedly in a position to raise the sum required for re-erection.
+The fact of strained relationship between the owner and the tenant, will not mean that he does not require the suit premises reasonably and bona fide for the purpose of re-erection,:
+Daw Daw Thi v. U Thein Maung &Co., Ltd. and one, 1954, B.L.R. 14 (H.C.); and Bhulan Singh and others v. Ganendra Kumar Roy Chowdhury, A.I.R. 1950, Calcutta, p. 74, followed.
+S. B. Tikavaran v. Maung Pe Than and five others, 1959, B.L.R. 84 (H.C.), referred to.
+Wan Hock for the appellant/applicant.
+Hla Pe (I)for the respondent.
+U SAN MAUNG, J.—This appeal under section 20 of the Union Judiciary Act is against the judgment and decree of the learned single Judge of the late High Court in Civil First Appeal No. 47 of1960 wherein the learned Judge set aside the judgment and decree in Civil Regular Suit No. 192 of 1958 in which the plaintiff-appellant Daw Thein Shwe obtained a decree for the ejectment of the defendant respondent S. M. Chowdhury from the premises suit.
+
+It would appear that in Civil Regular Suit No. 192of 1958 the plaintiff Daw Thein Shwe who was the owner of a single-storeyed house being No. 260, Bagaya Phongyi Road, Myenigone, sought to eject the defendant S. M. Chowdhury from one of the rooms in the house on the ground that he was a tenant and that the premises were required reasonably and bona fide for the purpose of re-erection or essential and major structural repairs. The defence of S. M. Chowdhury was that the suit premises were not reasonably and bona fide required by the plaintiff either for re-erection or for major structural repairs as it was in quite a habitable state. One other defence was that the notice under section 106 of the Transfer of Property Act was inoperative as the plaintiff had withdrawn the arrears of rent which had been deposited by the defendant with the Controller of Rents. On the pleadings the learned trial Judge framed a number of issues of which the most important were those relating to the question whether or not the suit premises were reasonably and bona fide required by the plaintiff for the purpose of re-erection or major structural repairs and whether the notice must be deemed to have been waived. On the question of waiver of notice, the learned Judge held that the defendant was required to vacate the premises by the end of February 1958, the plaintiff had withdrawn arrears of rent from the Controller only up to the end of January1958 and that accordingly the notice was valid in law. On the question of the bona fide nature of the requirement of the suit premises for the purpose of re-erection, the learned Judge held that the suit premises were old, that the plaintiff had already obtained permission to build a two-storeyed' structure after demolishing the present building, and that the plaintiff was financially in a position to erect such a building. He accordingly decreed the plaintiff's suit with costs.
+
+Being dissatisfied with the judgment and decree of the trial Court, the defendant S. M. Chowdhury appealed to the late High Court and the learned Judge on the Appellate Side by his judgment and decree now under appeal dis-missed the plaintiff's suit with costs. In so doing the learned Judge held that from the evidence of R. K, Dutta (DW 3), an Assistant Engineer of the National Housing Board, the premises in suit were still habitable for the next 10 or 15 years and that therefore the plaintiff could not be held to have reasonably and bona fide required the same for the purpose of re-erection. In coming to this conclusion the learned Judge purported to rely on the decision of a Bench of the late High Court in S. B.Tikavaram v. Maung Pe Than and five others (1).
+Now, the building in suit was admittedly about 30 years old as according to the defendant himself he first occupied it in the year 1931 as tenant of the then owner Ram Sunda Pandit. R.K. Dutta (DW 3), an Engineer cited by the defendant himself admitted that the corrugated iron sheets of the roof and the wall of the house were quite old. He also gave his opinion that the house was, however, still habitable for the next 10 or 15 years and this opinion was probably based on the fact that it was built with pyinkadoe posts.
+The question therefore resolves to this. Can the owner of a house which is about 30 years old be said not to require it reasonably and bona fide for the purpose of rebuilding if it could still last for the next 10 years or so, even though its roofs and walls which are made of corrugated iron are very old? The answer in our opinion is in the negative.
+Regarding the means possessed by the plaintiff to erect a two-storeyed building in place of the present om her son Maung Myo Nyun (PW I) stated that the plaint it has
+
+already accumulated a sum of K 15,000 required for the purpose of erecting a building according to the plan approved by the Municipality. There is nothing to contradict him on this point. Also there is nothing to contradict his statement that his father was earning a salary of K 500 per mensem, that he himself was getting about K 415 per mensem and that his three younger brothers were also salary earners, their salaries being K 300 and K 150 per mensem. They were all living together in two of the rooms of the suit premises.
+Therefore, even if the plaintiff has not yet accumulated a sum of about K 15,000 necessary to erect a building according to the approved plan, she is undoubtedly in a position to raise such a sum.
+The defendant's contention on the other hand is that the plaintiff was a poor lady and that when she was about to erect a new kitchen at the back of the suit premises she had to sell a bus and a lorry which she owned. However, even if the plaintiff did sell her bus and lorry, that does not necessarily mean that she had to do so in order to raise sufficient money to build the kitchen.
+The defendant has also given evidence of the strained relationship existing between him and the plaintiff because of his failure to vacate when asked to do so. He said that the plaintiff tried to raise the standard rent by making an application to the Rent Controller and that she failed in her purpose. He also said that the plaintiff tried to cut off the water supply from his room to force him to vacate. However, even assuming that the relationship between the plaintiff and the defendant had become strained owing to his failure to comply with her request to vacate from the room which he was occupying, this fact alone will not mean that the plaintiff did not require the suit premises reasonably and bona fide for the purpose of re-erection. The learned Judge of the late High Court had relied upon
+
+the case of S. B. Tikavaram v. Maung Pe Than and five others (1) where the facts were quite different from the present. There, the landlord who wanted to demolish the existing dwelling houses occupied by tenants for the purpose of building a cinema in its place was refused a decree for ejectment of the tenants. There was nothing in that case to show that the building sought to be demolished was either old or dilapidated so as to make the proposed demolition a reasonable undertaking. The decision more in point is contained in the case of Daw Daw Thi v. U Thein Maung & Co., Ltd. and one (2). Although it was a case under section II (1) (d) of the Urban Rent Control Act, one of the decisions relied upon, namely, Bhulan Singh and others v. Ganendra Kumar Roy Chowdhury (3) was under a provision of law similar to section 11 (1) (e) of the Urban Rent Control Act,1948. In that case it was observed by Harries, C.J. “It appears to me that the premises are bona fide required by the landlord for the purpose of rebuilding, if the landlord honestly requires them for that purpose. The equivalent of the phrase 'bona fide' is honestly'. It refers to the state of the landlord's mind. The landlord therefore will been titled to possession as against the tentant if he established that he honestly requires this premises for re-building."
+In the case now under consideration we are of the opinion that the plaintiff did require the suit premises reasonably and bona fide for the purpose of re-erection. In fact if she did not carry out her avowed intention she would be liable on the bond which she would have to execute to the effect that she would give effect to the purpose of re-building a house within a period of nine months from the date of vacation of the premises by the tenant. The bond which she would have to execute is
+
+fixed at K 5,000 with one surety in the like amount. As the new building when erected will come within the provision of Ministry of Finance and Revenue Notification No. 35, dated the 16th February 1951, the question of reinstatement will not arise. In the result the appeal succeeds. The judgment and decree of the High Court are set aside and those of the trial Court restored with condition that the bond to be executed by the plaintiff should be as mentioned above. The plaintiff is entitled to costs of this appeal. Advocate fees in this Court being assessed at five gold mohurs.
