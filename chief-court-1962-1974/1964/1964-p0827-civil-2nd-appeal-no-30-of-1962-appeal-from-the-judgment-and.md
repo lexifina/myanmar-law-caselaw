@@ -1,0 +1,63 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1964-11-27
+number: "Civil 2nd Appeal No. 30 of 1962; Appeal from the judgment and decree passed by the District Judge, Shwebo, on the 7th April, 1962, arising out of Civil Regular Suit No. 6 of 1959, Township Court, Mogok."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578120836"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578120836"
+law_report_year: "1964"
+pages: "827-833"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U San Maung, J."
+note: "."
+---
+
+# U HASAN (APPELLANT) V. (1). DAW AYE KYI (2) MA MA GYI AND (3) MAUNG THEIN HTAY (RESPONDENTS).
+
+U HASAN (APPELLANT)
+V.
+(1). DAW AYE KYI (2) MA MA GYI AND (3) MAUNG THEIN HTAY (RESPONDENTS).*
+Representative suit---Civil Procedure Code 0.1, r.5-Suit for ejectment filed by member of Society-whether representative suit--dismissal of suit--whether justified--remand of suit-0.41, r .23, Civil Procedure Code.
+
+Civil 2nd Appeal No. 30 of 1962; Appeal from the judgment and decree passed by the District Judge, Shwebo, on the 7th April, 1962, arising out of Civil Regular Suit No. 6 of 1959, Township Court, Mogok.
+
+Before U San Maung, J.
+
+Where the Plaintiff filed a suit for ejectment as a member of the Moslem community and the trial Judge had treated the suit as a representative suit; but the lower Appellate Court held that it was not a representative suit, and.. that even if it was one, general notice to the members of the Moslem -community should have been issued.
+On 2nd Appeal;
+Held: Even if the learned trial Judge had omitted to issue a public notice to the Moslem Community, the omission was that of the Court for which the Plaintiff should not be penalised.
+The provisions of Order 1, Rule 8, of the Civil Procedure Code as to publication of notice are peremptory and must be complied with, but the omission to do so, would not necessarily result in the dismissal of the suit.
+Shyam Lal v. Mussa mat Lalli and another, A.I.R. (1922) All. 16 & 18, referred to.
+Accordingly, the suit should be remanded to the trial Court for trial according, to law.
+Phu Kyaw Wai v. Ah Sein and another, (1958) B.L.R. 353., referred to.
+S.L. Verma (Advocate) for the appellant.
+MyaSein (Advocate) for the respondents.
+U SAN MAUNG, J.--InCivil Regular Suit No. 6 of 1959 of the Township Court of Mogok, which has beeninvested
+
+with jurisdiction to hear cases up to the value of five 2984 thousand kyats, the plaintiff U Hasan, who is the appellant in the present appeal, sued the defendant-respondents Daw Aye Aye Kyi and two others for their ejectment from the premises in suit, which is a building on Holding No. 62 of1959-60 in Block No. 19, Myoma Ashe Quarter, Mogok Town. In the title of the plaint, the plaintiff described himself as U Hasan, Timber Trader of Mogok. However, in paragraph 3 of the plaint, the plaintiff stated that the suit building and the site on which it is situate, were declared as public wakf by the owners Saya Aziz and his wife Daw Pwa Kmi about 35 years ago and entrusted to the members of Moslem Society as representing the Moslem Community. In paragraph 1 of the plaint, he stated that he, being a member of the Moslem Society, had been authorised by the Moslem Community of Mogok to file the present suit. With the plaint, the plaintiff filed a letter of authority by which ten members of the Moslem Community stated that they have authorised the plaintiff U Hasan, a timber trader, to file a suit on behalf of the Community. It was the plaintiff's case that the defendants, who were tenants of the premises in suit, had been: paying rent to suchelders of the community as Mohamed Seth and, on the death of Mohamed Seth, to Dr. Sattar, son of Mohamed Seth, but since the death of Dr. Sattar, the defendants would not give rent to anybody in spite of the repeated demands. The plaintiff also averred that the building which was old and dilapidated was in need of essential repairs.
+The defendants by their written statement contended enter alia that the plaintiff had no locus standi to file the present suit. They also denied that the suit premises be longed to Saya Aziz and his wife, that it had been dedicated to wakf property and that they have been tenants paying rent to either Mohamed Seth or his son Dr. Sattar as:
+
+representing the Moslem Community. In reply to the written statement, the plaintiff reaffirmed that it was a representative suit and that accordingly the Court should issue necessary notices under Order 1, Rule 8, of the Civil Procedure Code.
+The Township Court had from the very outset of the case treated the suit as one under Order 1, Rule 8,of the Civil Procedure Code. However, when in pursuance of the statement contained in the reply to the written statement, the Court issued notices underorder 1, Rule 8, it was only to the ten members whose names appeared in the letter of authority filed by the plaintiff with his plaint. No general notice to the Moslem Community as required by law was published. After framing several issues as set out in the judgment of the trial Court, the learned trial Judge decided that since the plaintiff was suing in a representative capacity, and that he had been given leave under Order 1, Rule 8, of the Civil Procedure Code, the suit was maintainable. On issues of fact, he held that the house and its site originally belonged to Saya Aziz and his wife Daw Pwa Hmi and that the owners had dedicated the same as wakf property. He however decided that This dedication was invalid as it was not made by a registered instrument. He accordingly dismissed the plain tiff's suit.
+Being dissatisfied with the judgment and decree of the Trial Court, the plaintiff appealed to the District Court of Shwebo, and the learned District Judge by his judgment in Civil Appeal No. 4 of 1960, now under appeal, confirmed the judgment and decree of the trial Court and dismissed the plaintiff's appeal. Inso doing, the learned District Judge came to the conclusion that in view of the fact that the plaintiff had stated in the title of the suit that he was suing as U Hasan, timber trader of Mogok, and in the absence of anything in the title of the suit itself
+
+that it was one under Order 1,Rule 8, of the Civil Procedure Code, the trial Court was wrong in having treated it as a representative suit. Moreover, the trial Court was wrong in not having issued a general notice to the members of the Moslem Community as required by law, if in fact it was a representative suit. Accordingly the plaintiff had no locus standi to file the present suit.
+Thereafter, instead of dismissing the plaintiff's suit on that basis, the learned District Judge went on to consider issues of fact. He came to the conclusion that it was not proved that the house and its site in suit belonged to Saya Aziz and his wife Daw Pwa Hmi as claimed by the plain tiff, that it was dedicated by this couple as public wakf and that the defendants had been paying rents to Mohamed Seth and his son Dr. Sattar as representatives of the Moslem Community.
+In this second appeal by the plaintiff U Hasan, it is contended by his learned Advocate that in spite of the fact that in the title of the suit the plaintiff had described himself as U Hasan, timber trader of Mogok and had omit ted to say that the suit was a representative suit under Order 1, Rule 8, of the Civil Procedure Code, the averments in the plaint and the statement in the letter filed with the plaint amply showed that U Hasan was suing for and on behalf of the Moslem Community of Mogok. Moreover, the suit had been treated as such by the learned Township Judge as evident from the diary entry dated the 27th October 1959, the date on which the plaintiff filed his suit. If the learned trial Judge had omitted to issue a public notice informing members of the Moslem Community of Mogok, that such a suit had been filed by the plaintiff, the omission was that of the Court for which the plaintiff should not be penalised. Accordingly, the learned District Judge was wrong in considering that the suit now under appeal was not underorder 1, Rule 8, of the Civil Procedure Code and in holding that the plaintiff had no locus
+
+standi to file it. Furthermore, having come to that conclusion which he did on this point, the learned District Judge was wrong in going into the issues of fact.
+In my opinion, the contentions of the learned Advocate for the appellant must be allowed to prevail. In Daw Nyun Hlaing v. Daw Khin Chit and five others (I), I had dismissed the suit of the plaintiff on the ground that the plaintiff should have brought the suit in are presentative, and not in a personal, capacity. I had also refused to allow amendment of the plaint at the stage where the case was before the late High Court.
+The case more in point, however, is Phu Kyaw Wai V. Ah Sein and another (2). In that case where the plaintiff apparently filed a suit on behalf of the Chinese Association of Katha and the learned trial Judge granted him necessary permission under Order 1, Rule 8, of the Civil Procedure Code but omitted to issue a general notice according to law, U Thaung Sein, J., in second appeal, set aside the judgment and decree of both the trial Court and the lower Appellate Court and remanded the suit under Order 41, Rule 23, of the Civil Procedure Code.
+The learned Advocate for the defendant-respondents objected to the remand of the present suit on the ground that the finding of fact of the District Court being entirely in their favour and the present appeal being one under clauses (a), (b) and (c) of sub-section(1) of section 100 of Civil Procedure Code, no such remand as proposed should be made.
+However, the observations of the learned Judges composing the Full Bench of the Allahabad High Court in Shyam Lal v. Mussamat Lalli and another (3) are entirely in favour of the course which I propose take. There it was held that the provisions of Order 1, Rule 8, Civil
+
+Procedure Code, as to publication of notice were peremptory and must be complied with but that the omission to do so would not necessarily result in the dismissal of the suit. In this connection, Piggott, J. observed:
+"My real difficulty in this case is that I think that in a sense a question of jurisdiction is involved; that is to say, if the plaintiffs are to be allowed to sue in a representative capacity and if there is a decree in their favour at all on this claim, it must be a decree granted to them in a representative capacity. The Court below gave them the required permission but neglected to comply with the mandatory provisions of the law as to the procedure to be followed in order to make such permission effective. I am much impressed by the view taken by the learned fudges in Dhunput Singh v. Paresh Nath Singh [(1893) 21 Cal. 180.] where they suggest that any permission granted prior to the issue of the notice required by that is now Order I, Rule 8 of the Civil Procedure Code is subject to the result of the issue of such notice. In effect I am inclined to doubt whether in the absence of such notice, the plaintiffs could hold anything more than a conditional permission to sue in a representative capacity, granted subject to necessary conditions which were never fulfilled.
+If so, it becomes doubtful whether the decree in their favour as it stands is really a decree granted to them according to the terms of their claim, that is to say, in a representative capacity."
+Walsh, J., after agreeing that the question of jurisdiction was involved, proceeded to say:
+"I am quite satisfied that the dismissal of this suit would have bound all the class whom the plaintiffs claim to represent. If the suit is either decreed or dismissed without notice to the class which is supposed to be represented, their mouth is closed."
+For the reasons given above, I would set aside the judgment and decree of both the courts below and under Order
+
+41, Rule 23, remand the suit to the trial Court for disposal according to law after is suing general notice to members of the Moslem Community at Mogok. As regards costs, since the appellant succeeds on a point raised only in this Court, I would direct that both the appellant and the respondents must bear their own costs in the first Appellate Court and in this Court. Costs of the suit must however abide the final result. Under section 13 of the Court Fees Act a certificate for the refund of court fees paid by the appellant on the memorandum of appeal in this Court, will be issued to him.
