@@ -1,0 +1,66 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1963-11-21
+number: "Civil First Appeal No. 26 of 1962 against the decree of the 4th Judge, City Civil Court, Rangoon, in C.R. Suit No. 359 of 1961, dated 31st May 1962."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578028775"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578028775"
+law_report_year: "1963"
+pages: "864-870"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before. U San Maung, J."
+note: "."
+---
+
+# DAW NYEIN KHIN (APPELLANT) v. MESSRS. JAFFER BROS. LTD.(RESPONDENT).
+
+DAW NYEIN KHIN (APPELLANT)
+v.
+MESSRS. JAFFER BROS. LTD.(RESPONDENT).*
+
+Fraud-Objection in a later suit to set aside a decree in a former suit on grounds of fraud- fraud intrinsic to the former suit-later suit not maintainable.
+
+Civil First Appeal No. 26 of 1962 against the decree of the 4th Judge, City Civil Court, Rangoon, in C.R. Suit No. 359 of 1961, dated 31st May 1962.
+
+Before. U San Maung, J.
+
+The respondent had filed a suit in1951 against the Appellant, praying among others for a declaration that the sale deed in favour of the appellant in respect of the suit lands was null and void as the sale was Benami.
+A decree was passed ex-parte against the appellant in that suit in 1959.
+Subsequently in 1961, the appellant filed the present suit for a declaration that the ex-parte decree passed against her in the previous suit was null and void, as the same was obtained against her by fraud and by making of false statements.
+The Iearned trial Judge however dismissed the suit.
+Held: In the previous suit, the appellant by her written statement had raised the very same points raised by her in the suit under appeal. The fraud and false statements alleged by her were intrinsic in nature and not extraneous to the previous trial. Therefore, the suit under appeal is not maintainable in law.
+K.E. Musthan V. Babu Mohendra Nath Singa 1.Ran. p. 500, referred to.
+Moreover in the case now under consideration the appellant cannot seek to agitate the issues which she had already tried to agitate in the former suit on the mere allegation that the statements made by the plaintiff in the former suits were false.
+M.A. Maistry v. Abdul Aziz Rahmeniv. Ran. 471; and Gopater and another v. Abdul Aziz, IX Ran. 135, referred to.
+Kyaw Htoon (Advocate) for the appellant.
+Hla Pe (I) (Advocate) for the respondent.
+U SAN MAUNG, J.--This appeal by Daw Nyein Khin, the plaintiff in Civil Regular Suit No. 359 of 1961 of the City
+
+Civil Court, Rangoon, is against the judgment and decree 1963 of that Court dismissing her suit against the defendant respondent Messrs. Jaffer Brothers Limited as represented by M. D. Ebrahim, its alleged Managing Director. The facts giving rise to the present appeal are briefly these.
+In Civil Regular Suit No. 610 of 1951 of the City Civil Court, Rangoon, Messrs. Jaffer Brothers Limited which was a private limited company incorporated under the Companies Act, sued by its Managing Director Mohamed Ebrahim the then defendant Ma Nyein Khin for a declaration that the registered deed of sale dated the 13th July 1950 by which the four pieces of leasehold land in suit were sold to her for a sum of Rs. 500 by M. E. A. Jaffer(deceased) was null and void, for cancellation of that deed and for an injunction restraning the defendant from un lawfully obstructing the payment of rent to the plaintiff by the tenants residing on the land. The plaintiff's case was that the suit land belonged to it and that these lands had been let out to tenants who had been paying rent, that on the 13th July 1950 M. E. A. Jaffer as Managing Director of the Company purported to sell to Ma Nyein Khin, who was no other than his second wife, the four pieces of leasehold land in suit for a consideration of Rs. 500that M. E. A. Jaffer had no authority whatsoever to sell these lands and that the sale was benami and for no consideration whatsoever, the lands being worth, in fact, about Rs. 10,000. The then defendant Ma Nyein Khin filed a written statement denying that the sale was benami and without consideration as alleged by the then plaintiff. On the other hand, she said that her husband M. E. A. Jaffer as Managing Director of the then plaintiff company had absolute authority to sell the suit lands and that the sale of these lands to her was bona fide and for consideration. She also contended that the plaint was insufficiently stamped and that Mohamed Ebrahim was not the Managing Director of the plaintiff company.
+
+Although the suit was filed on the 24th May 1951, it dragged on for several years for the reasons noted in the diary of the proceedings. On the 3rd February 1958, however, Ma Nyein Khin's Advocate U Kyaw Htoon withdrew from the case on the ground that he had no further in structions from his client. So the case was ordered to proceed ex-parte against Ma Nyein Khin. The ex-parte hearing was also a protracted one, so that judgment was passed only on the 3oth October 1959 in favour of the then plaintiff company, Messrs. Jaffer Brothers Limited. The evidence led by the plaintiff was to the effect that Messrs. Jaffer Brothers Limited was a private limited company consisting of Mohamed Ebrahim and his son M. E. A. Jaffer, that M. E. A. Jaffer was the Managing Director and Mohamed Ebrahim was the Director of the company, that the suit lands which had been purchased by the company were at the time of their alleged sale to Ma Nyein Khin by M. E. A. Jaffer worth not less than Rs. 10,000 that both M. E. A. Jaffer and his wife Ma Nyein Khin did not have the means to purchase the same as they were entirely dependent on Mohamed Ebrahim for their food and lodging. It was also shown that on the death of M. E. A. Jaffer, Mohamed Ebrahim who was the sole surviving member and Director of the company became its Managing Director.
+On the 22nd July 1960, nearly nine months after Civil Regular Suit No. 610 of 1951 was decreed against her, Ma Nyein Khin filed an application to set aside this decree on the ground that she did not take any interest in the hearing of Civil Regular Suit No. 610 of 1951 as she was under the impression that this suit would be withdrawn in the same way as another suit which had been filed against her by Mohamed Ebrahim, viz. Civil Regular Suit No. 948 of 1950 of the City Civil Coun Rangoon, which was withdrawn on the 3rdFebruary 1958. The reply of Mohamed Ebrahim to this contention was that the other
+
+suit which was against Ma Nyein Khin in respect of the premises of Jaffer Brothers Limited Kerosene Office was DAW NYEIN withdrawn as the building was demolished by the Municipal Corporation and it was not worthwhile to proceed with that suit. That fact, said Mohamed Ebrahim, was no excuse for Ma Nyein Khin not taking interest in Civil Regular Suit No. 610 of 1951.
+The application of Ma Nyein Khin to set aside the ex-parte decree passed against her was dismissed by the City Civil Court on the ground that firstly, the application disclosed no sufficient cause for setting aside the decree and secondly, it was hopelessly barred by limitation. Ma Nyein Khin appealed to the late High Court against the order of the City Civil Court refusing to set aside the ex parte decree against her, but this appeal, viz. Civil Miscellaneous Appeal No. 7 of 1961, was subsequently dis missed as withdrawn on the 8th June 1961.
+On the 4th May 1961 Ma Nyein Khin filed the suit now under appeal. It is for a declaration that the ex-part decree passed against her in Civil Regular Suit No. 610 of 1951 of the City Civil Court, Rangoon, was null and void. In her plaint it is stated that she was the second wife of M. E. A. Jaffer who died on or about the 26th July 1950,that prior to his death M. E. A. Jaffer was Managing Director of Messrs. Jaffer Brothers Limited of which M. D. Ebrahim was one of the Director, that Messrs. Jaffer Brothers Limited itself ceased to exist since the date of the death of M. E A. Jaffer in 1950, that prior to his death M. E. A. Jaffer Managing Director of the company sold the four pieces cf leasehold land in suit to her for a sum of Rs. 500 by a registered deed of sale dated the 13th July 1950,that after the death of M. E. A. Jaffer, M. D. Ebrahim alleging himself to be the Managing Director of Messrs. Jaffer Brothers Limited instituted Civil Rifular Suit No. 610 of 1951 of the City Civil Court, Rangoon, asking for a declaration that the registered deed of sale of
+
+the suit lands in her favour was null and void, that after
+she had filed her written statement in that suit the trial DAW NYEIN
+KHIN was protracted and through misunderstanding her MESSRS. Adyocate withdrew from the case on the 27th February JAFFER BROS. 1958 and ex-parte decree was passed against her on the
+goth October 1959. This ex-parte decree should be set aside, she said, on the ground that the same was obtained against her by fraud and by making of false statements, namely (i) that M. D. Ebrahim was the Managing Director of Messrs. Jaffer Brothers Limited ; (i) that M. E. A. Jaffer had no authority to sell the properties in suit; and (iii) that at the date of the suit Messrs. Jaffer Brothers Limited was still in existence.
+
+The defendant Messrs. Jaffer Brothers Limited by its Managing Director Mohamed Ebrahim filed a written statement contesting the plaintiff's suit. Therein it is stated inter alia that as the fraud and false statements alleged by Ma Nyein Khin were of an intrinsic nature which had already been alleged or should have been alleged in Civil Regular Suit No. 610 of 1951, the decision in that case operated as res judicata and no suit to set aside the ex-parte decree was, maintainable. The learned 4th Judge of the City Civil Court who tried the suit accepted this plea of the defendant Messrs. Jaffer Brothers Limited and dismised the plaintiff Ma Nyein' Khin's suit. Hence this appeal.
+Now, from the facts narrated above it is clear that Ma Nyein Khin by her written statement in the previous suit had raised the very points now sought to be raised, by her in the suit under appeal. The fraud and false state ments alleged by her were intrinsic in nature and not extraneous to the previous trial. Therefore, the suit now: under appeal is not maintainable in law. In this connec tion, the decision in the case of K. e. Musthan v. Babu Mohendra Nath Singh (1) is apposite. Here it was held.
+
+that where a decree has been passed against a party by acc proper Court, it is not open to another Court to entertain a suit to set aside a decree when the sole point is whether the Court' was wrong in believing the evidence called before it and that a suit to set aside a decree on the ground of fraud is maintainable only when the fraud alleged' was extraneous to the previous trial.
+In course of the judgment in the above-mentioned case, Beasley, J. observed at page 504:
+“The test to be applied is, is the fraud complained of not something that was included in what has been already adjudged by the Court, but extraneous to it? If, for instance a party be prevented by his opponent from conducting his case properly by tricks or misrepresentation, that would amount to fraud. Applying that part of the judgment to the present case can it be said that the Court has not adjudged whether the evidence complained of in that case was true or false? It certainly has decided that that evidence was true. How then can it be said that the giving of false evidence was a matter which was extraneous to what the Court has decided."
+This observation applies with equal force to the case now under consideration. In M A. Maistry v. Abdul Aziz Rahman (2) where it was held that the dismissal of an application toset aside an ex-parte decree for failure to furnish security does not bar a suit to set aside the decree as having been obtained by fraud, a Bench of the late High Court of Judicature observed that where the fraud alleged is fact that perjured evidence had been given in the previous case, this was not a sufficient cause for bringing a suit to have the decree in that case set aside. The case of K. E. Musthan v. Babu Mahendra Nath Singh (1) was cited apparently with approval but distinguished on the ground that the defendant in K. E. Musthan's case had applied for and failed to have the ex-parte decree set
+
+aside on the ground that summonses were not duly served 1963 on him. In Gopatar and another v. Abdul Aziz (3) it was held by a Bench of the late High Court of Judicature that vi a previous decree cannot be set aside on a mere general allegation of fraud or collusion, thus enabling a party to reagitate in the subsequent suit issues in the original suit in which the decree had been passed against him.
+The two decisions above-mentioned are also relevant to show that the plaintiff in the case now under consideration cannot seek to agitate the issues which she had already tried to agitate in the former suit on the mere allegation that the statements made by the plaintiff in the former suit were false.
+In the result the appeal fails and it is dismissed with costs; Advocate fees being assessed at five gold mohurs.
