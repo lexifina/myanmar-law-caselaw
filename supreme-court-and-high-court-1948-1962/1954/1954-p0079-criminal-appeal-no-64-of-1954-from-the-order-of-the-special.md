@@ -1,0 +1,57 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1954-03-05
+number: "Criminal Appeal No. 64 of 1954 from the order of the Special Judge, Pegu, in Criminal Regular Trial No. 14 of 1953,"
+url: "https://rcms.usc.gov.mm/precedentDetail/1576903914"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1576903914"
+law_report_year: "1954"
+pages: "79-85"
+case_type: "ရာဇဝတ်မှု"
+case_sub_type: "Appellate Criminal"
+judges: "Before U San Maung and U Thaung Sein, JJ."
+note: "."
+---
+
+# MAUNG TUN SHIN (APPELLANT) v. THE UNION OF BURMA (RESPONDENT).
+
+MAUNG TUN SHIN (APPELLANT)
+v.
+THE UNION OF BURMA (RESPONDENT). *
+Murder--Initial robbery followed after lapse of time by murder of hostage Identity of murderer not established-Confession, admissibility of, after maker's death, against surviving robber-Conviction under s. 302 (1) (c) read with s. 34, Penal Code -Common intention to commit murder, inference whether reasonable-Conviction altered to one for robbery though not charged with it.
+
+Criminal Appeal No. 64 of 1954 from the order of the Special Judge, Pegu, in Criminal Regular Trial No. 14 of 1953,
+
+Before U San Maung and U Thaung Sein, JJ.
+
+Held: A confession is admissible in evidence though the maker is dead.
+Maung Shin and two others v. The Union of Burma, (1948) B.L.R. 425.
+Held also: From the mere fact that the appellant was a participant in the robbery it does not necessarily follow that the only reasonable inference possible is that there was a common intention to kill the owner of the hut.
+Maung Myint v. The Union of Burma, (1948)B.L.R. 379.
+Held further: As the appellant confessed to taking part in the robbery he probably envisaged the possibility of being convicted of robbery, and is therefore not prejudiced in any way by the absence of a specific charge when the conviction is altered to one of robbery.
+Thein Maung for the appellant.
+U Chit (Government Advocate) for the respondent,
+The judgment of the Bench was delivered by
+U THAUNG SEIN, J.—This is an appeal by one Maung Tun Shin who has been convicted by the learned Special Judge(Sessions Judge), Pegu, of an offence under section 302 (1) (c), read with section 34, of the Penal Code, and sentenced to death.
+
+facts leading up to that conviction and sentence are briefly as follows:
+The scene of the tragedy lay near the field hut of U Tun Kyaw (deceased) situated at a short distance from Hnet-gyi-ye-gyaw village in the Pegu District. On the night of the 9th July1953, while the deceased and his family were seated outside the hut they were surprised to hear footsteps approaching in their direction. Suddenly a voice called out to them to go into an adjoining cow-shed and lie on their stomachs. This was followed by what has been described by the inmates as the sound of the bolt action of a gun thus indicating that the lusoes were armed with a rifle. Needless to say, U Tun Kyaw and family ran into the cow-shed and lay face downwards just as two robbers rushed into the hut. There was a third lusoes but he took good care to remain in the dark outside the hut. As usual the robbers ransacked the hut and after assaulting U Tun Kyaw and his wife Ma Hla (PW 2)demanded cash and jewellery. But the family were not possessed of jewellery and cash and could not therefore produce them.
+While the ransacking of the hut was in progress Maung Nyun Tin (PW 1), the son of U Tun Kyaw, who was near his father, happened to raise his head and in the faint light thrown from the lamp burning in the hut he was shocked to recognise the lusoe outside the hut as the appellant Maung Tun Shin. It appears that they had been old friends and met for the first time several years ago at Rangoon while they were both employed as coolies in the Supplies Department. They soon became close friends and when Maung Nyun Tin returned to his native village of Hnet-gyi-ye-gyaw the appellant went along with him. After living with U Tun Kyaw's family for some
+
+months the appellant eloped with a girl from the neighboring village of Banda and thus moved to that village. In short, the appellant was a friend of U Tun Kyaw's household and it was on this account that he took good care to hide his identity on the night in question. To continue with the sequence of events, after an abortive attempt to extort cash and jewellery the lusoes decamped with a trifling loot of three fowls and a dashe. Strangely enough though there was no danger of pursuit from the villagers, they led away U Tun Kyaw as a hostage. Shortly after their departure Maung Nyun Tin lodged a report of the incident with a neighbor named Ko San Kyu (PW 4) and a search began for U Tun Kyaw. Day dawned without any trace of the unfortunate U Tun Kyaw and Maung Nyun Tin proceeded to Hnet-gyi-ye-gyaw village and reported the matter to U Sein Tun (PW5), the headman. In that report he clearly mentioned that one of the robbers was the appellant Maung Tun Shin. This led to the arrest of the appellant by the headman of Banda village. Apparently the appellant realised that the game was up so far as he was concerned and made what was thought to be a clean breast of the whole affair before the village lugyis. His statement was recorded by Maung Khe Maung (PW 13), the President of the Ba-Ta-La-Sa, and a hidden Japanese rifle was also pointed out by the appellant among some bushes. In that statement he admitted having participated in the attack on U Tun Kyaw's but along with one Maung Yan Maung, who has since absconded, and Maung Ni Kwe. Buthe asserted that he was an unwilling participant and that he had been compelled by means of threats to accompany Maung Yan Maung and Maung Ni Kwe. He then went on to describe how U Tun Kyaw was brought away as a
+
+hostage and the murderous attack on the latter by Maung Ni Kwe in a chaung at some distance from the hut. After the murder of U Tun Kyaw by Maung Ni Kwe__so says the appellant the party proceeded towards the latter's hut. A few minutes later, Maung Ni Kwe in turn met his fate when a venomous snake bit him on the leg. They hurried to the hut of his employer Ko Than Doke (PW 6) but on reaching it he was already in a grave and critical condition. Here they parted company and each returned to his respective hut.
+The appellant was handed over by the lugyis to the Police who produced him before a Magistrate and his confession was duly recorded as per Exhibit (ဋ) in the trial record. It may be noted that this confession was merely a repetition of his former statement to the village elders and he adhered to it throughout the trial. Immediately after the arrest of the appellant the Police visited the hut of Maung Ni Kwe only to find the latter's corpse. That Maung Ni Kwe died of snake bite was clearly proved by the evidence of two se-say as Maung Tun Sein (PW 7) and Maung Bu (PW 17), who were called in to attend on him on the night in question. By the time these se-say as arrived Maung Ni Kwe, who was in a hopeless condition, realised that his end was drawing nigh. Consequently he was in a penitent mood and confessed to these-say as that he had been guilty of a grave crime. He then described the attack on U Tun Kyaw's hut along with the appellant and Maung Yan Maung and of the murder of U Tun Kyaw in a chaung. But he insisted that this murder was the work of the appellant alone and that he had no hand in it. That such a confession is admissible in evidence, despite the fact that the confessor is dead, has been laid down in Maung Shin and two
+
+others v.The Union of Burma (1). As indicated by Maung Ni Kwe and the appellant, the corpse of U Tun Kyaw was found in a chaung, and the post- mortem examination revealed that he had been brutally hacked to death.
+As stated earlier, the appellant on his part stuck to his “confession " and disclaimed all responsibility for the murder. According to the Exhibit (ဋ) confession, he even went to the extent of pleading for U Tun Kyaw's life and was almost shot by Maung Ni Kwe. On the other hand, Maung Ni Kwe's version is that the murderer was the appellant. The question is which of these two versions is the truth. The learned trial Judge was of the view that it is immaterial as to who actually inflicted the fatal injuries as all the participants in the robbery were equally liable for the murder “under the law enacted under section 34 of the Penal Code.” Obviously he over looked the ruling in Maung Myint v. The Union of Burma (2), where the law relating to “common intention" in respect of acts committed by several accused was discussed and laid down as follows:--
+"Essence of joint liability under s. 34 of the Penal Code is the existence of a commom intention leading to doing of a criminal act in furtherance of such intention. Such inference of common intention should not be reached unless it is a necessary inference. ‘Necessary inference’ must mean the only reasonable inference possible, not merely the probable inference."
+Now, it is impossible to decide from the evidence on record as to who actually murdered the deceased U Tun Kyaw. Then again, from the mere fact that the appellant was a participant in the robbery it does not necessarily follow that "the only reasonable inference possible" is that there was a common
+
+intention on the part of the robbers to kill the owner of the hut. In short, the conviction under section 302 (1) (c), read with section 34, of the Penal Code, was clearly wrong and will have to be set aside. The question then arises whether he should be convicted and sentenced under section 392 of the Penal Code. After all, he admitted both in his confession and throughout the trial of having taken part in the robbery and his story of the coercion and threats by the other two companions was undoubtedly a gross invention. But he was not charged with an offence under section 392 of the Penal Code in the trial Court and the problem is whether he will be prejudiced by the alteration of the conviction under section 302 (1) (c), read with section 34, of the Penal Code, to one under the former section. In this connection the following observations in Maung Myint v. The Union of Burma (1) are most apposite:
+“The true test for alteration of conviction is whether the facts are such as to give the accused notice of offence for which he is going to be convicted though not charged and that the accused is not prejudiced by the mere absence of a specific charge."
+The defence set up by the appellant clearly indicated that he was bent on proving that he had been forced to join the robbers. In other words, he probably envisaged the possibility of being convicted of robbery and set out to meet that charge. He was thus not prejudiced in any way by the absence of a specific charge undersection 392 of the Penal Code. We are convinced therefore that the conviction in this case can be altered to one under section 392 of the Penal Code.
+
+Accordingly, the conviction of the appellant Maung Tun Shin under section 302 (1) (c), read with section 34, of the Penal Code, will be altered to one under section 392 of the Code. In view of the brutal manner in which the hut owner U Tun Kyaw was murdered, we consider that the appellant should be awarded the maximum penalty under the latter section. The sentence of death passed on the appellant will therefore be set aside and instead he is directed to undergo 10 (ten) years' rigorous imprisonment.
+U SAN MAUNG, J.-I agree.
