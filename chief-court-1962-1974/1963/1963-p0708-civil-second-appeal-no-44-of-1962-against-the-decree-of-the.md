@@ -1,0 +1,62 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1963-10-18
+number: "Civil Second Appeal No. 44 of 1962, against the decree of the Additional District Court of Pyapon in Civil Appeal No. 9 of 1961, dated 31st May 1962."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578028749"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578028749"
+law_report_year: "1963"
+pages: "708-713"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U San Maung, J."
+note: "."
+---
+
+# MAUNG MYA THAN AND ANOTHER (APPELLANTS) V. U TUN TIN (RESPONDENT).
+
+MAUNG MYA THAN AND ANOTHER (APPELLANTS)
+V.
+U TUN TIN (RESPONDENT).*
+
+Possessory title-suit by holder of possessory title against mere purchaser----whether maintainable-no necessity of possession for the statutory period of 12 years.
+
+Civil Second Appeal No. 44 of 1962, against the decree of the Additional District Court of Pyapon in Civil Appeal No. 9 of 1961, dated 31st May 1962.
+
+Before U San Maung, J.
+
+The Plaintiff/Respondent sued the Defendants/Appellants for their ejectment from the suit land. According to the Plaintiff he became the owner of the suit land by obtaining it as a gift from one “P.T." the original owner (and his grandfather) and that he was in possession of the suit land till about 5 years before the date of suit when he left the area because of insurgent activities, and had left the same with his half-sister, who in turn had left the village for Rangoon for medical treatment in 1319 B.E.
+The Defendant/Appellants contended firstly that the Plaintiff/Respondent had abandoned the suit land; and also contended that one of them being a lineal descendant of the said "P.T." had some sort of claim over the land.
+The trial judge held that as the gift to the Plaintiff was not evidenced by a registered deed, it was invalid in law and dismissed the suit.
+On Appeal by the Plaintiffs, the lower Appellate Court decreed the suit on the ground that a suit based on possessory title was maintainable against a mere trespasser.
+On further Appeal by the Defendants to the Chief Court:
+Held: The Plaintiff had been in possession either by himself or through his licensce, his half-sister, till about 4 years before the date of suit.
+Accordingly, the conclusion arrived at by the lower Appellate Court is correct.
+Ismail Ariff v. Mahomed Ghons, I.L.R. 20 Cal. 834 (P.C.); Maung Nazo v. Ma Shwe Hmut and one, & L.B.R. 227(FB); Nisa Chand Gaita and others v. Kanchiram Bagani, I.L.R. 26 Cal. 579; Nga Tha Zan v. Sundey Siagh, III. U.B.R. 125; Narayana Row v. Dharmachar, I.L.R. 26Mad., 1514, referred to.
+It can be taken as settled law that it is not necessary in order to maintain a suit for ejectment based on a possessory title that the plaintiff should have been in possession of the suit land for the statutory period of 12 years or more.
+In the case now under consideration if the plaintiff's story is true, he had been in possession for more than 12 years.
+
+Assuming that he was in possession for to more than 10 or 11 years by himself, and through his licensee, his half-sister, he would still have the right 1963 to eject the defendants.
+Ma Saw v. Maung Shwe Gan and one, XIL.B.R. 415; Ma Pwa Zon and two. Ma Pan I and one, I.L.R. VRan. 154, referred to.
+U Kyaw (I) (Advocate) for the appellants.
+U San Myint (Advocate) for the respondent.
+U SAN MAUNG, J.-In Civil Regular Suit No. 21 of 1960 of the Township Court of Bogale, the plaintiff U Tun Tin who is the respondent in the present appeal, sued the defendant-appellants Maung Mya Than and Ma Saw Tin for their ejectment from the suit land which is a garden in Khulan-awazu West Village within the jurisdiction of Myingagone village Headman. This garden originally was a house-site belonging to the deceased U Po Tauk who migrated to Upper Burma about 18 years ago and died there a few years later. The plaintiff claimed that he became the owner of this garden in succession to U Po Tauk who gave it to him through love and affection, the being a grandson. He was in possession till about 5years before the date of the suit when he left for Rangoon because the area was infested by insurgents. He, however, left the garden in charge of a half-sister Ma Phwa, who also left the village for Rangoon about the year 1319 B.E. for the purpose of having medical treatment for her eyes. During her temporary absence from the village, the defendants Maung Mya Than and Ma Saw Tin built a house on the suit land and would not vacate when, on his return to the village, he asked them to do so. Hence the necessity for filing the present suit. The defendant appellants Maung Mya Than and Ma Saw Tin, on the other 'hand, contended firstly that since the garden land had been abandoned by U Tun Tin they had every right to take possession as it was not assessable to land revenue; they also contended that Ma Saw Tin being a lineal
+
+descendant of U Po Tauk she had some sort of claim over the land which originally belonged to U Po Tauk.
+On the pleadings, the most important issues involved were whether the plaintiff had any sort of title over the suit land by having been in possession thereof for many years and if not, whether the defendants had the right to squat upon it when they found it practically abandoned. After hearing witnesses cited by both the parties the learned trial Judge held that the plaintiff's story dhat the suit land originally belonged to U Po Tauk and his and wife Daw Hla Bone, and that when U Po Tauk-migrated to Upper Burma 18 years ago after the death of Daw Hla Bone, he gave the suit land to plaintiff U Tun Tin who remained in possession thereof till he himself left for Rangoon, was true. However, the learned trial Judge held that since the gift of the suit land by U Po Tauk to U Tun Tin was not evidenced by a registered deed it was invalid in law and that, therefore, the plaintiff who could only succeed on the strength of his title and not upon the weakness of the defence, must fail in his suit.
+The plaintiff U Tun Tin appealed and the learned Additional District Judge of Pyapon by his judgment and decree in Civil Appeal No. 9 of 1961, now under appeal, decreed the plaintiff's suit on the ground that a suit based on possessory title was maintainable against a mere trespasser. Being dissatisfied with the judgment and decree of the Additional District Court the defendants have preferred this appeal under clause (d) to sub-section (1) of section 100 of the Civil Procedure Code.
+Now, the parties to the suit and some of the witnesses cited by them are close relatives. U Po Tauk first married Daw Tar who died about 40 years ago. His issues by Daw Tar were U Tha U, father of the plaintiff U Tun Tin and Daw Ein May, mother of defence witness Ko Ba Myaing (DW 1). When U Tha U died, his wife married one U Po Sat and the issue of this marriage was Ma Phwa
+
+(PW, 3) half-sister of the plaintiff U Tun Tin. The defendant Ma Saw Tin is Ma Phwa's own daughter and is therefore, a niece of the plaintiff U Tun Tin. She is no blood relation of Ko Ba Myaing who, however, considered her to be his own niece and accordingly gave her and her husband permission to occupy the suit land on the ground that he, as grandson of U Po Tauk, had a claim thereto.
+It has been clearly established by evidence adduced for the plaintiff that after the death of Daw Tar, U PO Tauk married one Daw Hla Bone and that the plaintiff U Tun Tin resided with them till U Po Tauk migrated to Upper Burma, a few years after Daw Hla Bone's death. U Tun Tin then continued to be in possession of the suit land until he shifted to Rangoon about a year before the outbreak of the last World War leaving his half-sister Ma. Phwa in charge of the garden. About 6 years before the date of the suit Ma Phwa's husband Ko Aung Nyunt demolished the house in the garden and took the materials away without protest from anybody. Ma Phwa herself came to Rangoon about six years ago to have medical treatment for her eyes. While she was away from the village, her daughter Ma Saw Tin and son-in-law Maung Mya Than occupied the suit land and built a house thereon with the permission of Ko Ba Myaing, son of Daw Ein May, sister of the plaintiff's father U Tha U.
+According to U Tun Tin, after the death of Daw Tar and before his marriage to Daw Hla Bone, U Po Tauk gave his son U Tha U and his daughter Daw Ein May their share of inheritance so that they had no claim whatsoever to the suit land. This fact was not specifically denied by Ko Ba Myaing (DW I) who only said that he had no knowledge of it.
+However, as held by both the Courts below U Tun Tin had been in possession either by himself or through his licensee Ma Phwa of the suit land till about four years before the date of the suit, when Ma Phwa's own daughter
+
+Ma Saw Tin and her husband Maung Mya Than squatted on the suit land and built a house thereon without obtaining any permission either from U Tun Tin or Ma Phwa. In these circumstances the learned Judge of the Additional District Court held that possessory title in U Tun Tin having been established he could maintain a suit for ejectment against the defendants Ma Saw Tin and Maung Mya Than. In my opinion, the conclusion arrived at by him is correct.
+Now, in Ismail Ariff v. Mahomed Ghous (I) the Privy Council held that lawful possession of land is sufficient evidence of right as owner, as against a person who has no title whatever, and who is a mere trespasser, and that the former can obtain a declaratory decree against the latter as to his right and an injunction restraining him from interfering with his possession. Relying upon this dictum a Full Bench of the late Chief Court of Lower Burma held In re Maung Naw v. Ma Shwe Hmut and one (2) that mere previous possession is sufficient to support a claim for possession against one who has dispossessed the plaintiff when the defendant has no title himself. However, a Bench of the Calcutta High Court distinguishing the case of Ismail Ariff v. Mahomed Ghous (1) held in Nisa Chand Gaita and others v. Kanchiram Bagani (3) that mere previous possession for any period short of the statutory period of 12 years will not entitle a plaintiff to a decree for recovery of possession in a suit brought more than six months after dispossession, even if the defendant could not establish any title to the disputed land. This decision of the Calcutta High Court was followed by the Judicial Commissioner of Upper Burma in Nga Tha Zan v. Sunder Singh (4).
+The decision of the Calcutta High Court above cited was dissented from by the Madras High Court in Narayana
+
+Row v. Dharmachar (5). There it was held that possession is under the Indian, as under the English law, good title against all but the true owner and that prior possession of the plaintiff is sufficient title in an action of ejectment even if the suit be brought more than six months after the act of dispossession complained of, and that the wrongdoer cannot successfully resist the suit by showing that the title and right to possession are in a third person. The Madras decision was followed by the Chief Court of Lower Burma in Ma Saw v. Maung Shwe Gan and one (6) and by the late High Court of judicature at Rangoon in Ma Pwa Zon and two v. Ma Pan I and one (7). Ma Pwa Zon's case specifically dissented from Nga Tha Zan v. Sunder Singh (4).
+Therefore, it can be taken as settled law, that it is not necessary in order to maintain a suit for ejectment based on a possessory title that the plaintiff should have been in possession of the suit land for the statutory period of 12 years or more. In the case now under consideration if the plaintiff's story as supported by Ma Phwa (PW 3) and other witnessses, that he became possessed of the suit land since about 18 years before the date of the suit till he was dispossessed by the defendants about four years before the date of the suit, be accepted, he had been in possession for more than the statutory period of 12 years. Assuming that he was in possession for no more than to or II years by himself and through his licensee Ma Phwa he would, following the decision in Ma Pwa Zon and two v. Ma Pani and one (7), still have the right to eject the defendants.
+In the result the appeal fails and it is dismissed with costs, Advocate's fees being assessed at 3 (three) goldmohurs.
