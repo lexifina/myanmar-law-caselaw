@@ -1,0 +1,59 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1952-02-10
+number: "Civil Misc. Application No. 12 of 1951 being application under section 114 read with Order 47 of Code of Civil Procedure for review of judgment and decree passed in Civil 1st Appeal No. 60 of 1950, dated 16th March 1951."
+url: "https://rcms.usc.gov.mm/precedentDetail/1577072329676"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1577072329676"
+law_report_year: "1952"
+pages: "186-191"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U Tun Byu, Chief Justice, and U On Pe, J."
+note: "."
+---
+
+# HAJI RAHIM BUX (APPLICANT) V. SHAIK MUBARAK HUSSAIN (RESPONDENT).
+
+HAJI RAHIM BUX (APPLICANT)
+V.
+SHAIK MUBARAK HUSSAIN (RESPONDENT). *
+Rangoon City Civil Court Act-- Suit under s. 17 decreed on the basis that the occupant is a licensee— Distinction between a tenant and a license Urban Rent Control Act, ss. 12 (1) and 13.
+
+Civil Misc. Application No. 12 of 1951 being application under section 114 read with Order 47 of Code of Civil Procedure for review of judgment and decree passed in Civil 1st Appeal No. 60 of 1950, dated 16th March 1951.
+
+Before U Tun Byu, Chief Justice, and U On Pe, J.
+
+Held: That a suit against a licensee is maintainable under s. 17 of the Rangoon City Civil Court Act. The Urban Rent Control Act does not apply to a licensee. S. 12of the Urban Rent Control Act contemplates people whose right of occupation depend is on tenancy created by statute.
+One point of distinction between a licence and a lease is that there must be exclusive possession in the case of lease and that element of exclusive possession is absent in the case of a licence. Where exclusive possession is jacking a person cannot claim to be a tenant.
+S. R. Raju v. The Assistant Controller of Rents, Rangoon and others, (1950) B.L.R. 10, Indian Starch Products Ltd. and another v. The Controller of Rents, Rangoon oud another, (1950) B.L.R. 64; Gurbachan Singh v. Jos. E. Fernando, (1950). B.L.R. 1, referred to.
+Ba Gyan for the applicant.
+N. R. Burjorjee for the respondent.
+U ON PE, J.--This is an application for review of our judgment passed in Civil 1st Appeal No. 60 of 1950, which was an appeal by the applicant against the judgment and decree of ejectment by the Rangoon City Civil Court passed in its Civil Regular No. 587 of 1949. The ground on which this application is based is that one of the grounds raised before us in Civil 1st Appeal No. 6 of 1950 viz., “for that the learned trial Court should not have entertained a suit for ejectment under section 17 of the Rangoon City Civil
+
+Court Act in respect of the suit premises to which the Urban Rent Control Act of 1948applies and erred in law in so entertaining and ordering an ejectment, and the judgment is otherwise bad in law was not considered by us in our judgment dismissing the applicant's appeal.
+We might observe that the parties went to trial on one issue only, that is, whether the defendant is a permissive occupant or a tenant of the plaintiff, and this might be said to be the reason why the point now taken up in this review application was not considered specifically. In the appeal before us, we took the same view, on question off act, agreeing with the finding of the lower Court and, having come to that view, we must have considered that the question of the maintainability of the suit under section 17 of the Rangoon City Civil Court Act did not appear to be material for the decision of the case. On that footing; we disposed of the appeal in the manner we did, without touching any other points in the case which must have appeared to us to be immaterial for deciding the case. It will be true to say now, as when we heard the appeal, that if we see no grounds to change our view on the finding we had previously arrived at, the question of the maintainability of the suit can only be of academic interest.
+We have, however, allowed the learned Counsel for the applicant, assuming the point now under review to be an error or the face of the record, to reagitate the matter in his attempt to induce us to change our view on the character of the occupation by the defendant (applicant) of the suit room. he learned Counsel has referred to us the decisions of the Supreme Court in support of this contention that on facts, as in the present case, the Supreme Court held the occupation to be that of a tenant. The first case.
+
+referred to is that of S. R. Raju v. The Assistant Controller of Rents, Rangoon and two others (1). In that case the occupation was the outcome of an agreement which the parties agreed to describe as a licence and not as a sub-tenancy, and some part of which may be reproduced from the judgment:
+“Clause 9 of the agreement recites that as between the ‘licensee’ and the ‘licensor’ there shall be no interference and interruption of each other's business. There is also in clause6 a provision that out of the 14 almirabs in the said premises the ‘licensee’ shall be entitled to have the exclusive use of 12 almirahs. There is also another provision that the ‘licensee’ shall be entitled to keep his employee or employees or men to reside in the premises to enable him to run his own business. There is, further, another provision that the ‘licensee's’ representative will be jointly responsible with the licensor's representative for theft or loss of goods at nighttime on the premises.”
+The Supreme Court also found as follows:
+“That the third respondent desired to keep this transaction outside the meaning of a lease can be clearly understood, for he was paying to the second respondent Rs. 144 per mensem for the whole ground floor of house No. 99--101, Fraser Street, Rangoon, and was by this transaction obtaining a fee or rental of Rs. 500 per mensem for a part only of the same tenancy,”;
+and on thosegrounds it held that the occupation was inconsistent with the applicant being amere licensee.
+The next case of the Supreme Courtis the Indian Starch Products Limited and another v. The Controller of Rents,Rangoon, and another (2) where, following S. R. Raju's case (1) it was held that“the distinction between a licence and a lease is that there must be exclusivepossession in the case of lease and that element of exclusive possession is absentin the case of a licence.”
+
+The third case of the Supreme Court referred to is Gurbachan Singh v. Jos. E. Fernando (1), where the test distinguishing between a licence and a lease has been laid down following the principle enunciated in S. R. Raiu's case (2). There was an agreement in this MUBARAK case too under which, as set out in the judgment, “the respondent agreed to allot to the appellant a floor space measuring 17 feet in length and5 feet in width along the northern side of the show room, reserving to the respondent therein a floor space of 4 feet in length and 22 inches in width. The appellant was under the agreement to pay 'a guaranteed monthly commission' of Rs. 100 to the respondent as consideration for the allotment of the space. On the space allotted to the appellant had been constructed teak-wood fixtures and two show cases for the purpose of the appellant's business in the sale of radio goods and service of radio internments,” and it was held that an exclusive right of occupation in that specified area was given, and that the respondent's case that the appellant was mere licensee necessarily fails.
+The case, before us, is distinguishable from those cases. In coining to the finding that the applicant is a licensee in this case we do not consider that we are at variance with the principles laid down in the Supreme Court cases, for the essence of a lease which is exclusive possession is clearly lacking in the present case. We do not think we should reproduce the facts except to say, because on the evidence in the case exclusive possession was found not to have been proved, that we held that the applicant was a licensee. The holding of the key of the premise does not necessarily mean exclusive possession, if there are other circumstances which would indicate, as in this case, that the licensor cannot be excluded from using
+
+the premises in question. It is clear from the Supreme Court's decision that the allotment of specified space I need not be enclosed, provided such allotment gives exclusive possession, to constitute a lease. It is the essence of the transaction that is to be looked at, and, for the reasons already given previously when we J. heard the appeal, we see no grounds to differ from that finding.
+The next point that has been urged is that the Urban Rent Control Act contemplates giving relief to persons who are non-tenants like licensees and that section 12 (1) of the Act contains provision which tends to support this view.
+The relevant portion of section 12 (1) reads:
+“In any area or in respect of any class of premises to which the Governor may, by notification, declare this section to apply, any person, not already being a tenant of any premises but being inoccupation of such premises bona fide for residential or business purposes, may make application to the Controller to be permitted to continue in occupation of such premises, and the Controller shall, on the applicant making a written declaration of his willingness to pay the standard rent of such preemies, issue a written order to the said applicant permitting him to continue in occupation of the said premises and shall send a copy of his order to the landlord, or his authorized agent, if his whereabouts are known.”
+It has been submitted that the words “any person, not already being a tenant of any premises, but being in occupation” imply occupation by those persons who are called licensees as in this case and that this interpretation is in accordance with the principle governing the interpretation of statutes.
+When one keeps in view the object of the Urban Rent Control Act, which is primarily to give relief to tenant-class of people, the interpretation of the words “any person, not being a tenant but being in occupation
+
+of a premise,” which is susceptible of more than one meaning should, in our view, be taken to mean the class of people intended to be protected by the Act. To been titled to the protection under the Act, one must be a tenant or one who can become a tenant on his complying with the requirement as laid down under the Act. Under section 12 of the Act, a person, not already being a tenant but being in occupation of a premise for residential or business purposes, may make an application to the Controller to be permitted to continue to occupy, giving an undertaking to pay the standard rent and become a statutory tenant. Section13 of the Act which follows section 12 makes it clear that section 12 refers to persons who are qualified to be statutory tenants. Sections 12 and 13 will have to be read together to get at the right interpretation of the words in question. When these two sections are read together, it becomes clear that section 12 contemplates people whose right of occupation depends on tenancy created by statute.
+A licensee stands on a different footing and cannot be classed with the aforesaid persons. His right of occupation is assured to him as long as the licence lasts, whereas the right of occupation on a tenancy rests on payment of rent. In our view, we consider that the case of a licensee is not contemplated to fall within the ambit of the Urban Rent Control Act and, that the suit has, therefore, been rightly entertained under section 17 of the Rangoon City Civil Court Act.
+In the result, this application for review cannot be entertained and is accordingly rejected; Advocate's fees three gold mohurs.
+U Tun Byu, C.J.-- I agree.
