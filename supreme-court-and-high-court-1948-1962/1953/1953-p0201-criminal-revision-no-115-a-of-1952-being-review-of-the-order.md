@@ -1,0 +1,71 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1953-03-30
+number: "Criminal Revision No. 115 (A) of 1952 being review of the order of the Additional Sessions Judge, Pakokku, in Criminal Regular Trial No. 10 of 1952, on reference by Sessions Judge, in Criminal Reference No. 1 of 1952."
+url: "https://rcms.usc.gov.mm/precedentDetail/1577338988"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1577338988"
+law_report_year: "1953"
+pages: "201-208"
+case_type: "ရာဇဝတ်မှု"
+case_sub_type: "Appellate Criminal"
+judges: "Before U San Maung, J."
+note: "."
+---
+
+# THE UNION OF BURMA (APPLICANT) v TA OH AND THREE OTHERS (RESPONDENTS).
+
+THE UNION OF BURMA (APPLICANT)
+v
+TA OH AND THREE OTHERS (RESPONDENTS). *
+Undertrials-Military Personnel-Custody of, Civil Jail or Military Custody - Criminal Procedure Code, ss. 167 and 344(1)-Prisoners' Act, s. 3.
+
+Criminal Revision No. 115 (A) of 1952 being review of the order of the Additional Sessions Judge, Pakokku, in Criminal Regular Trial No. 10 of 1952, on reference by Sessions Judge, in Criminal Reference No. 1 of 1952.
+
+Before U San Maung, J.
+
+At the request of the military authorities, the Additional Sessions Judge remanded to military custody a corporal and four riflemen of the Karenni regiment who were standing trial before him on a charge of murder.
+Held: A Magistrate acting under s. 167 of the Criminal Procedure Code may in his discretion authorize the detention of a person against whom the police are holding an investigation into jail custody or into police custody as the circumstances may require. In the case of an under-trial prisoner who has to be remanded under s. 344 of the Criminal Procedure Code the Magistrate or Judge has no such discretion.
+Queen-Empress v. Engadu and others,11 Mad. 90 at 101; In re Krishnaji Pandurang Joglekar, 23 Bom. 32: NagendraNath Chakrararti, 51 Cal. 402, referred to and followed.
+In re M. R. Venkatraman and others, 49 Cr. L.J. 41, distinguished.
+Held further: The language of s. 344 (1) of the Criminal Procedure Code seems to indicate that the person to whose custody an under-trial prisoner is committed must be one amenable to the warrant of the Court; and what the Legislature means by saying that an accused person if in custody may by warrant be remanded into custody is custody in jail.
+Kunden Lal and others v. The Crown,12 Lah. 604, followed.
+Mya Thein (Government Advocate) for the applicant.
+
+U SAN MAUNG, J. —In Criminal Regular Trial No. 10 of 1952 of the Court of the Additional Sessions Judge, Pakôkku, Maung Aung Yin alias Kyaw Yin and four others were sent up for trial by the Myingyan Police under section 302/34 of the Penal Code for the alleged murder of two Police Constables of the Special Police Reserve at Myingyan foreshore on the evening of the 10th of June 1951. Of the five accused in the case one is the Corporal and four others are the riflemen of the Karenni Regiment. On the 20th August1952 when the case against them was sent up for trial the five accused were brought under Police custody before the Sessions Judge, Myingyan, who then forwarded the case to the Additional Sessions Judge for disposal after remanding the accused to the 5th of September 1952. The - learned Additional Sessions Judge came on circuit to Myingyan in September and on the 8th of September 1952 when the five accused were produced before him, he remanded them to jail custody for the following day for the purpose of passing certain orders. They were not produced on the next morning because it was not found necessary and the case was therefore adjourned till the 10th of October 1952 after the remand papers had been signed. Subsequently, acting on a letter received from the Military Headquarters at May myo, the Additional Sessions Judge passed orders on the 22nd of September 1952 in his case diary directing the four accused riflemen to behanded over to Capt. Chit Swe of the Army after an acknowledgment of this fact had been taken from him by the
+
+Superintendent of Jail, Myingyan. The letter which prompted the Additional Sessions Judge to take this action reads as follows:
+“To
+U KHIN MG. U,
+Asst. Div. and Sessions Judge,
+Pakokku.
+SUBJECT. --Discipline - No. 91229/L/CPL AUNG YIN AND PARTY OF IE KAY AH.
+* * * *
+"It is requested the u/m Persl., who at present being detained in Central Jail Myingyan, may please be handed over to Capt. Chit Swe of 10 Buregt for safe custody. They will be produced before you when required."
+This letter was signed by an Officer of the Headquarters, North Burma Sub District, Maymyo.
+The question now for consideration is whether it was legal for the Additional Sessions Judge to have handed the four under-trial prisoners to what may be called “Military custody". The learned Sessions Judge of Myingyan, who has referred this case to this Court for orders, has strongly relied upon the ruling in the cases of Kunden Lal and others v. The Crown (1) and Bal Krishna v. The Crown (2) for his contention that the order of the learned Additional Sessions Judge was illegal.
+In the first place I would like to point out that under section 435 of the Criminal Procedure Code the Sessions Judge may call for and examine the record of any proceeding before any inferior criminal Court within his jurisdiction for the purpose of satisfying himself as to the correctness, legality,
+
+etc. of any finding, sentence or order recorded therein. As the Additional Sessions Judge, Myingyan, is an Additional Judge of the Sessions Court, he has concurrent jurisdiction with the Sessions Judge himself, so that section 435 of the Criminal Procedure Code does not empower the Sessions Judge to call for and examine the record of proceedings of the Additional Sessions Judge. The case of Emperor v. Bhatu Sadu Mali (1) relied upon by the Sessions Judge is not of any help as the facts therein contained are quite different from the present.
+However, as the matter involved in this case is important I shall proceed to pass orders under section 439 of the Criminal Procedure Code as the High Court may, in its discretion, exercise any of the powers specified in that section no matter in what manner the proceedings of a subordinate Court have come to its notice. Now, the custody of a person during the investigation of the case against him by the Police is regulated by the provisions of section 167 of the Criminal Procedure Code, which provides inter alia that “the Magistrate to whom an accused person is forwarded under this section may, whether he has or has not jurisdiction to try the case, from time to time authorize the detention of the accused in such custody as such Magistrate thinks fit, for a term not exceeding fifteen days in the whole.” During the enquiry or trial of the case, however the custody of an accused person is regulated by the provisions of section 344 (1) of the Criminal Procedure Code, which is in the following terms:__
+“344. (1) If, from the absence of a witness or any other reasonable cause, it becomes necessary or advisable to postpone the commencement of, or adjourn any inquiry or
+
+trial, the Court may, if it thinks fit, by order in writing, stating the reasons therefor, from time to time, postpone or adjourn the same on such terms as it thinks fit, for such time as it considers reasonable, and may by a warrant remand the accused if in custody: "
+Comparing these two sections the significant difference is that whereas in section 167the words “in such custody as such Magistrate thinks fit” occur, section 344(1) of the Criminal Procedure Code speaks of remanding the accused if in custody by a warrant. The difference in the language of these two sections seems to me to be not without its due significance. Paragraph 419 of the Courts Manual, which deals with places of custody, reads as follows:
+“419. Section 167 empowers the Magistrate to authorize detention in such custody as he thinks fit. The remand should ordinarily be to jail, if there is a jail in the subdivision. If there is no jail the remand should ordinarily be to the police station at the headquarters of the subdivision or township. Detention in an outlying police-station or outpost or any other place should not be authorized except in cases of real necessity, as for instance, where there is reason to believe that the accused can point out stolen property or materially assist in elucidating a case or bringing other offenders to justice. In every case the place in which the accused is to be confined shall be specified in the Magistrate's order and warrant.”
+Thus the Magistrate acting under section 167 of the Criminal Procedure Code may, in his discretion, authorize the detention of a person, against whom the police are holding an investigation, into jail custody or into police custody as the circumstances may require. In the case of an under-trial prisoner who has to be remanded under section 344 of the Criminal Procedure Code, the Magistrate of Judge seems to have no such discretion as is given to the Magistrate under section 167 of the Criminal
+
+Procedure Code. This is the view taken by the Calcutta, Madras and Bombay High Courts. In Queen-Empress v. Engadu and others (1) "under an order made under section167, Criminal Procedure Code, the accused person is detained in the custody of the police, or in such other custody as the Magistrate making the order thinks fit. Ordinarily, no doubt, he will be in the custody of the police. Such detention is altogether different from the custody in which an accused person is kept under remand given under section 344, Criminal Procedure Code, which is the custody provided by the legislature for under-trial prisoners.” In in reKrishnaji Pandurang Joglekar (2) Parsons J., said __
+“The Magistrate in his proceedings in the present case says that 'remands were given from time to time to complete police investigation — section 344, Criminal Procedure Code.' This section, however, relates to proceedings in inquiries or trials, and has nothing to do with police investigation, and it contemplates a remand to jail and not to police custody."
+In the case of Nagendra Nath Chakravarti (3) a Bench of the Calcutta High Court observed –--
+“The power of remand under section 167 is given to detain prisoners in custody while the police make the investigation, and in a proper case, to commence the inquiry. But the custody mentioned in section 344 is quite different and is intended for under-trial prisoners."
+A discordant note, however, seems to have been sounded by a Bench of the Madras High Court in Inre M. R. Venkatraman and others (4) where it was held that “whenever an accused is brought before the Court and the Court issues an order of remand, the Magistrate has complete freedom to
+
+remand the accused to whatever custody he thinks fit.” However, a study of that case shows that the observation was not meant to be of general application but was only directed to showing that the Magistrate making a remand under section 344 had the discretion of choosing to which jail the undertrial should be remanded.
+Now, there is nothing in the Code of Criminal Procedure regulating the places of custody of under trial prisoners. However, the language of section 344 (1) of the Criminal Procedure Code seems to indicate that the person to whose custody an under-trial prisoner is committed must be one amenable to the warrant of the Court. The answer to the question as to who is such a person is furnished by section 3 of the Prisoners' Act, which reads:
+“The officer in charge of a prison shall receive and detain all persons duly committed to his custody, under this Act or otherwise, by any Court, according to the exigency of any writ, warrant or order by which such person has been committed, or until such person is discharged or removed in due course of law.”
+The word "prison” is defined in the Prisons Act as “any jail or place used permanently or temporarily under the general or special orders of the President for the detention of prisoners” but not including any place for the confinement of prisoners who are exclusively in the custody of the police. Therefore, I have no doubt whatsoever in my mind that what the legislature means by saying in section 344 (1) of the Criminal Procedure Code that an accused person, if in custody, may by warrant be remanded into custody, is custody in jail. In this connection it is worthy of note that the Prisons Act makes a distinction between two classes of criminal prisoners,
+
+namely, a criminal prisoner by which is meant any prisoner duly committed to custody under a warrant of a Court or authority exercising criminal jurisdiction and a convicted criminal prisoner by which is meant any criminal prisoner under sentence of a Court including a person detained in prison under the provisions of Chapter VIII of the Code of Criminal Procedure. The whole matter has been exhaustively discussed by a Bench of the Lahore High Court in Kunden Lal and others v. The Crown (1) which has been strongly relied upon by the learned Sessions Judge in his order of reference. There it was held that during an enquiry or trial the custody in which an accused person concerned in such enquiry or trial is to be detained is “judicial” custody or, in other words, confinement in a prison, which, according to section 3 of the Prisons Act, means any jail or place used permanently or temporarily under the general or special orders of a Local Government for the detention of prisoners, which term, as applied to criminal prisoners, means any prisoner duly committed to custody under the writ, warrant or order, of any Court or authority exercising criminal jurisdiction. I may say with great respect that I am fully in agreement with the views expressed by the learned Judges composing that Bench.
+For these reasons I would set aside the order of the Additional Sessions Judge, Myingyan, directing the four accused Ta Oh, Khi Ye, Di Ye and Phi Ye into what may be termed “Military” custody and direct that the Additional Sessions Judge do proceed with the trial of the case against them according to law in the light of the remarks contained above.
