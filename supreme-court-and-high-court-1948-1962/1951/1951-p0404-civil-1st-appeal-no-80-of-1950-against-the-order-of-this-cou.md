@@ -1,0 +1,58 @@
+---
+court: "Supreme Court or High Court of the Union of Burma"
+date: 1951-10-10
+number: "Civil 1st Appeal No. 80 of 1950 against the order of this Court on the Original Side in Civil Regular No. 302 of 1947, dated 23rd November 1950."
+url: "https://rcms.usc.gov.mm/precedentDetail/1576750712"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1576750712"
+law_report_year: "1951"
+pages: "404-409"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U On Pe and U San Maung, JJ."
+note: "."
+---
+
+# EPHRAIN SOLOMON (APPELLANT) v. C.AH FOUNG AND ANOTHER (RESPONDENTS).
+
+EPHRAIN SOLOMON (APPELLANT)
+v.
+C.AH FOUNG AND ANOTHER (RESPONDENTS).*
+Mesne profits--Meaning of-Whether it includes interest---S. 2 (12) of the Code of Civil Procedure-Grant of interest.
+
+Civil 1st Appeal No. 80 of 1950 against the order of this Court on the Original Side in Civil Regular No. 302 of 1947, dated 23rd November 1950.
+
+Before U On Pe and U San Maung, JJ.
+
+Held: That in view of the definition of mesne profits in s. 2 (12) of the Code of Civil Procedure it is clear mesne profits mean not only those profits which a person in wrongful possession of the property actually received or might with due diligence have received but also interest on such profits.
+When a preliminary decree grants mesne profits to the plaintiff it is not open to the Court at a later stage of the proceedings to say that the plaintiff is not entitled to any interest on the profits which the person in wrongful possession of the property actually received or might with ordinary diligence have received therefrom.
+V.C. K. P, Menon v. V.C.K. R. Menon,54 Mad. 955 (F.B.) at 960-961, followed.
+Kyaw Din for the appellant.
+Ze Ya for the respondents.
+The judgment of the Bench was delivered by
+U SAN MAUNG, J. --- In Civil Regular Suit No. 302 of 1947 of the Original Side of this Court the plaintiff-appellant Ephrain Solomon, who sued the defendant-respondents C. An Foung, Chin Hone On and two others for possession of the premises in suit and for mesne profits for the use and occupation of the said premises as from the 1st of August 1947 to the 30th of November 1947 reserving to himself the right to sue for future mesne profits, was granted a
+
+preliminary decree dated the 5th of March 1949 by the then Hon'ble Judge sitting on the Original Side (U Bo Gyi J.), in these terms:
+"Suit for possession of immoveable properties mentioned in paragraph 1 of the plaint and for recovery of Rs.2,000 due as. compensation or mesne profits for use and occupation of the said properties by the defendants from 1st August 1947 to 30th M November 1947at the rate of Rs.500 per month; the plaintiff reserving his rights to sue for compensation or mesne profits which may be due in future in respect of the said properties.
+For the purpose of jurisdiction the suit is valued at Rs.47,000 and for Court-fees the suit is valued at Rs.45,000being the market value of the properties as per certificate of valuation annexed to the plaint and at Rs.2,000 for compensation or mesne profits.
+This cause coming on the 22nd, 23rdand 24th days of February, 1949, and the 2nd day of March, 1949, for hearing and disposal before the Hon'ble Justice U Bo Gyi, one of the Judges of the High Court, Rangoon, in the presence of Mr. V. S. Venkatram with Mr. M. Ahmed, Advocates for the plaintiff, U Zeya, Advocate for the 1st and 3rii defendants and Mr. C. A. Soorma, Advocate for the 2nd defendant and there being no appearance by or on behalf of the 41h defendant and this day for delivery of judgment;
+It is Held: That the plaintiff is entitled to mesne profits as claimed as regards the 7th issue set out hereunder and it is ordered that the said issue be remitted to the Official Referee for enquiry and report together with his findings thereon and reasons thereof.
+It is further Ordered: That the suit do stand adjourned for making a final decree until the Official Referee has filed his report.
+7th Issue
+Is the plaintiff entitled to mesne profits and, if so, what is the amount and against whom?"
+The decree was confirmed by an Appellate Bench of this Court in Civil 1st Appeal No. 19 of 1949, the appellants in the case being the respondents
+
+C. Ah Foung and Chin Hone On. Thereafter by an order dated the 19th of June 1950, a Commissioner was appointed for the purpose of taking accounts in No respect of the mesne profits to which the plaintiff was entitled under the preliminary decree passed in his favour on the 5th of March 1949. The Commissioner (U Tin Toon) reported that the plaintiff was entitled to mesne profits for a period of28 months from the date of the institution of his suit, namely, the 17th of December 1947, at the rate of Rs.500 per mensem with interests thereon calculated month by month at the Court rate of 9 per cent per mensem and that the total mesne profits to which he was entitled was Rs.14,000 plus Rs.1,488-Rs. 15,488. When the matter came lip again before the Original Side of this Court, the Hon'ble Judge (U Aung Tha Gyaw J.,) ordered that there should be a final decree for the payment of mesne profits to the extent of Rs.16,000consisting of Rs.2,000 specifically claimed in the plaint and Rs. 14,000 for the period of 28 months commencing from the 17th of December 1947 at the rate of Rs. 500 per mensem. The interest recommended by the learned Commissioner was disallowed. No mesne profit was given for part of the month of December prior to the institution of the suit.
+Both the learned Commissioner, to whom the matter regarding mesne profits was referred, and U Aung Tha Gyaw J., seem to have overlooked the fact that in the preliminary decree granted to the plaintiff-appellant Ephrain Solomon it was mentioned that the plaintiff was entitled to mesne profits as claimed; and the mesne profit claimed was merely for the period 1st of August 1947 till the 30th of November 1947, the right to sue for future mesne profits being reserved. However, since the respondents have not filed a cross-appeal in regard to the grant of
+
+mesne profits to the plaintiff- appellant for the period of 28 months commencing from the 17th of December 1947, the matter does not need any further consideration.
+This appeal is by the plaintiff Ephrain Solomon against the order of U Aung Tha Gyaw disallowing interest and mesne profits for the period 1st of December 1947 till the 16th of December 1947 regards interest itis clear that the learned Judge on the Original Side was wrong in not allowing any interest to the plaintiff. From the definition of mesne profits given insection 2 (12) of the Civil Procedure Code, it is clear that mesne profits means not only those profits which the person in wrongful possession of property actually received or might with ordinary diligence have received therefrom, but also interest on such profits. Therefore, when the preliminary decree, dated the 5th of March 1939 mentions, as it does, that the plaintiff is entitled to mesne profits, it is not open to the Court at a later stage of the proceedings to say that the plaintiff is not entitled to any interest on the profits which the person in wrongful possession of property actually received or might with ordinary diligence have received therefrom. It is no doubt true that the Court which has still seizin of the case can decide the quantum of mesne profits which the plaintiff should receive, and this includes the amount of interest properly payable to him. Therefore when the Commissioner recommends that a certain sum of money should be included in the mesne profits as interest, it is within the jurisdiction of the Court to reduce the amount to a sum lower than that recommended by the Commissioner, or to enhance the amount to a sum greater than that recommended by the Commissioner. It is not open to the Court totally to disallow any interest given at that stage. In this connection we are entirely in agreement with the
+
+observations of Anantakrishna Ayyar J., in the case of V.C.K.P. Menon v. V.C.K.R. Menon (1).There the learned Judge observed:
+"According to the definition of the expression' mesne profits,' contained in section 2 (12) of the Code of Civil Procedure, Mesne profits of property' means 'those profits which the person in wrongful possession of such property actually received or might with ordinary diligence have received therefrom together with interest on such profits.' The result is that, though the first decree (which would be a final decree so far as the delivery of the property is concerned, but only a preliminary decree in so far as it directed an inquiry as to the mesne profits, past or future be a decree for 'mesne profits’ merely, yet, having regard to the definition of the term' mesne profits' mentioned above, the Court which inquires into the amount of mesne profits should award to the successful plaintiff not only the profits which the defendant in wrongful possession actually received or might with ordinary diligence have received from the property during the period in question, but also award interest' on such profits. No separate, or specific direction in the first decree as regards the award of interest is necessary to enable the Court when inquiring into the amount of mesne profits to piss a decree for interest also on the said amounts of profits, under Order 20, Rule 12 (2), Code of Civil Procedure. The questions,---whether mesne profits should be awarded or not, and if so, the period for which the same should be awarded,--are questions to be decided by the Court which passes the first decree under Order 20, Rule 12 (1), Code of Civil Procedure. 'Mesne profits are in the nature of damages which such Court may mould, according to the justice of the case. It may, having regard to the circumstances, decline to award any mesne profits at all; or limit the period for which such profits are to be awarded ; or give specific directions as to how the same should be calculated having regard to the special circumstances of the case. Similarly such Court has jurisdiction to direct that no interest at all be awarded to the plaintiff, or to fix the rate of interest in the circumstances. All these are open to the Court which passes the first decree under Order 20,: Rule 12 (1). But, if that Court simply passes a decree for
+
+‘mesne profits' for a particular period, then it is no more open to the Court inquiring into the matter under Rule 12 (2), either to refuse mesne profits at all, or to limit the period for which profits should be decreed, or to decline to award any interest at all, though it is open to it to fix the amount of such profits and also to fix the rate of interest.”
+For these reasons we would allow the appeal in so far as it relates to interest and direct that interest as calculated month by month be given at the rate of 3 per cent per annum. The amount of interest so payable will be one-third of that recommended by the learned Commissioner, viz., one-third of Rs. 1,488 Rs. 496.
+As regards mesne profit for the period 1st of December 1947 till the 17th of December 1947, the appeal is dismissed for the reason which we have already given above, namely, that in the plaint the plaintiff has specifically stated that he would reserve his right to sue for mesne profits for the future period, namely, that commencing from the1st of December 1947. No such suit has been filed.
+In the result the appeal succeeds in part. The amount of mesne profits awarded to the plaintiff appellant will be increased by a sum of Rs.496 as calculated above. Each party must bear its own costs of this appeal.
