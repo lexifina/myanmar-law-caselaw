@@ -1,0 +1,58 @@
+---
+court: "Chief Court of Burma (from 1972 the Central Court)"
+date: 1963-08-29
+number: "Civil 1st Appeal No. 73 of 1960 against the decree of the City Civil Court of Rangoon in Civil Regular Suit No. 1061 of 1952, dated 19th September 1960."
+url: "https://rcms.usc.gov.mm/precedentDetail/1578120760"
+source: "Supreme Court of the Union, Ruling and Case Management System (rcms.usc.gov.mm)"
+court_basis: "period of the ruling (the system names no deciding court)"
+rcms_id: "1578120760"
+law_report_year: "1964"
+pages: "427-432"
+case_type: "တရားမမှု"
+case_sub_type: "Appellate Civil"
+judges: "Before U San Maung, J"
+note: "."
+---
+
+# MA MON AND ANOTHER (APPELLANTS) V. U MIN SIN (RESPONDENT)
+
+MA MON AND ANOTHER (APPELLANTS)
+V.
+U MIN SIN (RESPONDENT) *
+Sale Deed coupled with contemporaneous agreement for repurchase--whether mortgage by conditional sale--estopped by proviso to s. 58 (c) Transfer of Property Act-effect of reliance on the contemporaneous agreement-right to remain in possession--s.53 A Transfer of Property Act.
+
+Civil 1st Appeal No. 73 of 1960 against the decree of the City Civil Court of Rangoon in Civil Regular Suit No. 1061 of 1952, dated 19th September 1960.
+
+Before U San Maung, J
+
+The Appellants were among the Defendants in a suit for ejectment brought by the Respondent/Plaintiff. The Respondent had alleged that he was the owner of the house, having bought the same by a registered deed from the Defendants. The Appellants denied that there was an outright sale of the house and asserted that besides the aforesaid Sale Deed, there being a contemporaneous agreement for the repurchase of the house, the transaction was B mortgage by conditional sale.
+The trial Court passed a decree in favour of the Plaintiff as far as the Appellants, were concerned. On Appeal:
+Held: Although there is strong evidence to show that the transaction as evidenced by the registered deed and the contemporaneous agreement by the parties was in fact a mortgage, the defendants are estopped by the proviso to s.58 (c) of the Transfer of Property Act from contending that their house had not be an sold outright to the Plaintiff.
+Accordingly all that the Defendants can rely upon is the contemporaneous agreement and to show that they did attempt to repurchase their house within the stipulated period.
+The Defendants are therefore, entitled under s.53 A of the Transfer of Property Act to remain in possession of the suit house as they were able and willing within the stipulated period, and still are, to repurchase the house.
+Hla Tun Pru for the appellants.
+G. N. Banerji for the respondent.
+U SAN MAUNG, J.-In Civil Regular Suit No. 1061 of 1952 of the City Civil Court, Rangoon, the plaintiff U Min Sin who is the respondent in the present appeal, sued the defendant-appellants Ma Mon, her deceased husband
+
+U Htike and her daughter Ma Mya Yin for a declaration that he was the owner of the house known as No.83 13th Street, Rangoon and the site of which it is situate. He joined as co-defendants U Maung Maung and U Sine who were living on the ground-floor of the said house as tenants for a declaration that he was entitled to receive rent from them. His suit was decreed so far as the first three defendants were concerned but the suit as against U Maung Maung and U Sine was dismissed on the ground that there was no cause of action against them as they were willing to pay rent to anybody entitled to the same and had, in fact, deposited it with the Controller of Rents.
+The defendants Ma Mon and Ma Mya Yin appealed, U Htike having died in the meantime, and their appeal was dealt with by the late High Court in Civil First Appeal No. 73 of 1960. The learned single Judge on the Appellate Side (U Kyaw Tun, J.) who dealt with it, remanded the suit under Order XLI, Rule 25 of the Civil Procedure Code for findings on the three issues framed by him. In brief these issues dealt with the question whether or not U Min Sin had entered into agreement with U Htike, Ma Mon and Ma Mya Yin to resell the suit house for K 6,000 within two years and if so, whether these defendants had failed to exercise their option of repurchase within the period prescribed. The suit has now been re-submitted to this Court with findings to the effect that there was such an agreement for repurchase but that the defendants had failed to exercise their option within the stipulated period.
+Now, the plaintiff's case is that he was the owner of the suit house having purchased the same by the registered deed dated the 9th of May 1950 from the defendants U Htike, Ma Mon and Ma Mya Yin. By a written agreement entered upon with the defendants on the same date, he had permitted them to occupy the first floor of the suit house for two years without any rent.
+
+Regarding the ground-floor which was in the occupation of two tenants in the persons of defendants U Maung Maung and U Sine he was to receive the rent. The defendants U Htike, Ma Mon and Ma Mya Yin failed to repurchase the property within the stipulated period ending with the 9th of February (probably a mistake for the9th of May) 1952. On the other hand, they were still claiming to be the owners of the suit house and the defendants U Maung Maung and U Sine in conspiracy with them were denying his right to receive rent from them. Hence the necessity for filing the present suit.
+The defendants U Htike, Ma Mon and Ma Mya Yin denied that there was an outright sale of the suit house to the plaintiff U Min Sin as alleged by him. On the other hand, they contended that the transaction as evidenced by the registered deed of sale dated the 9th of May 1950 and the contemporaneous agreement between the parties was in fact a mortgage of the suit house for a loan of K 6,000 bearing interest at the rate of five percent per mensem. After a few months these defendants tried to redeem their property but they had been put off by the plaintiff on several pretexts. So about the end of June 1951, they had to send him a lawyer's notice asking him to allow redemption. This also was unheeded by the plaintiff. Accordingly as they were able and willing to perform their part of the contract as set forth in the written agreement dated the 9th of May 1950, they were not liable to be ejected.
+In the course of his examination the plaintiff U Min Sin had to admit that he did receive a notice from the defendant's Advocate Mr. Dutt dated the 8th of August 1950, asking him to allow redemption. However, he said that he had told the defendants to bring the amount stipulated in the agreement but that the defendants had failed to appear.
+
+For the defendants there is one independent witness in the person of U Kyar Yoe who admittedly acted as do broker in the transaction between them and the plaintiff U Min Sin. According to this witness the transaction was in fact a loan of K 6,000 bearing interest at five per cent per mensem but that at the insistence of U Min Sin the registered deed dated the 9th of May 1950 evidencing sale of the suit house had to be executed. Contemporaneously, an agreement for repurchase of the suit house within a period of two years was also executed. It is Exhibit in the connected Civil Regular Suit No. 1338 of 1950. Out of K 6,000advanced to the defendants U Min Sin deducted the first month's interest amounting to K 300. Two other sums of K 300 were given as interest. Five months after the execution of the sale deed he accompanied the defendants to request the plaintiff to allow the defendants redemption, as the rate of interest was too high. The plaintiff put them off saying that he did not have in his possession the registered deed of sale executed by the defendants. According to this witness also the upper storey of the suit house was occupied by U Htike and his family while the lower storey was in the occupation of U Htike's tenants.
+The 4th and 5th defendants U Maung Maung and U Sine in giving evidence said that they were the tenants of U Htike paying him rent at the rate of K 60 per mensem which was reduced by the Rent Controller to K 35 per mensem. When the plaintiff claimed rent from them they were in a dilemma, so they had deposited the rent payable by them with the Controller of Rents.
+Now, although there is strong evidence to show that the transaction as evidenced by the registered deed of sale dated the 9th of May 1950 and the contemporaneous agreement between the parties was in fact a mortgage the defendants U Htike, Ma Mon and Ma Mya Yin are estopped by the proviso to section 58 (c) of the Transfer
+
+of Property Act from contending that their house had not been sold outright to U Min Sin. Section 58 (c) in so far as it is relevant for the present purpose reads:
+“Where the mortgagor ostensibly sells the mortgaged property on condition that on such payment being made the buyer shall transfer the property to the seller the transaction is called a mortgage by conditional sale.. . . . Provided that no such transaction shall be deemed to be a mortgage; unless the condition is embodied in the document which effects or purports to effect the sale."
+Accordingly, all that the defendants can rely upon is the contemporaneous agreement dated the 9th of May 1950, Exhibit "ခ " in the connected Civil. Regular Suit No. 1338 of 1950 and to show that they did attempt to repurchase their house within the stipulated period. In this they have succeeded. The notice sent by them through their Advocate Mr. Dutt, which was admittedly received by the plaintiff U Min Sin is clearly in favour of their version of the story. The relevant part of this notice reads as follows:
+"That my client by a registered deed of sale dated 9th May 1950 sold to you House No.83, 13th Street, Rangoon for a sum of K 6,000. By a deed of agreement, it was agreed that if my client could pay you back the said K 6,000 (the sale price of the said house) you would re-convey the said house to my client. Now my client is ready and willing to pay back to you the said K 6,000 and wants the said house to be re-conveyed to him (of course at my client's expense) without any delay. So you are hereby requested to inform me when I shall send you the draft of the deed of re-conveyance (i.e, sale of the said property by you to my client) for your approval or in the alternative you may send me the draft of re-conveyance drafted by you. An immediate reply is solicited as my client does not want to keep his money in hand for a long time."
+No doubt in the agreement dated the 9th May, it is mentioned that re-conveyance would be made to the
+
+defendants on their paying to the plaintiff K 6,000 and other sums as might be due. The plaintiff did not in his plaint ever that any sum other than K 6,000 was due from the defendants. In fact, I am of the opinion that the expression" and other sums that might be due" was meant to connote interest at the rate of five per cent per mensem.
+Nevertheless, as neither party can allege or prove that the transaction as evidenced by the two deeds was a mortgage no interest was payable and the plaintiff was bound to re-convey the suit house to the defendants on payment of the purchase price, namely, K 6,000.
+The defendants U Htike (deceased),Ma Mon and Ma Mya Yin were entitled under section 53A of the Transfer of Property Act to remain in possession of the suit house as they were able and willing within the stipulated period, and still are, to repurchase the house for a sum of K 6,000.
+In the result, the appeal succeeds. The judgment and decree of the trial Court for the ejectment of the defendant-appellant Ma Mon and Ma Mya Yin and the deceased U Htike are set aside and the plaintiff's suit dismissed with costs, Advocate's fees being assessed at 5 (five) gold mohurs.
