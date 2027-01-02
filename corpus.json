@@ -6,6 +6,8 @@
   "history": "in-force",
   "in_force_trailer": "In-force",
   "corpus": "mm/national/caselaw",
-  "coverage": "6,503 reported rulings of the courts of Myanmar (Burma Law Reports / Myanmar Law Reports), one file and one commit each, dated the day of the ruling",
-  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+  "coverage": "6,503 decisions, 17 May 1921 to 30 October 2026, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
+  "record_to": "2026-10-30",
+  "history_from": "1921-05-17"
 }
